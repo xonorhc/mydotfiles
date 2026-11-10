@@ -1,0 +1,61 @@
+{
+  "id": "fluoromachine",
+  "name": "Fluoromachine",
+  "version": "1.0.0",
+  "author": "ExistencialistaP",
+  "description": "Retro-futuristic cyber aesthetic with deep synthwave purples and fluorescent neon accents",
+  "dark": {
+    "primary": "#ff7edb",
+    "primaryContainer": "#2a2139",
+    "secondary": "#fede5d",
+    "surfaceText": "#f8f8f2",
+    "surfaceVariantText": "#f8f8f2",
+    "backgroundText": "#f8f8f2",
+    "outline": "#62558f",
+    "error": "#fe4450",
+    "warning": "#fede5d",
+    "info": "#36f9f6"
+  },
+  "light": {
+    "primary": "#ff7edb",
+    "primaryContainer": "#2a2139",
+    "secondary": "#fede5d",
+    "surfaceText": "#f8f8f2",
+    "surfaceVariantText": "#f8f8f2",
+    "backgroundText": "#f8f8f2",
+    "outline": "#62558f",
+    "error": "#fe4450",
+    "warning": "#fede5d",
+    "info": "#36f9f6"
+  },
+  "variants": {
+    "default": "fluoromachine",
+    "options": [
+      {
+        "id": "fluoromachine",
+        "name": "Fluoromachine Official",
+        "dark": {
+          "primaryText": "#261c3a",
+          "surface": "#1e152a",
+          "surfaceVariant": "#2a2139",
+          "surfaceTint": "#ff7edb",
+          "background": "#261c3a",
+          "surfaceContainer": "#1e152a",
+          "surfaceContainerHigh": "#2a2139",
+          "surfaceContainerHighest": "#493b67"
+        },
+        "light": {
+          "primaryText": "#261c3a",
+          "surface": "#1e152a",
+          "surfaceVariant": "#2a2139",
+          "surfaceTint": "#ff7edb",
+          "background": "#261c3a",
+          "surfaceContainer": "#1e152a",
+          "surfaceContainerHigh": "#2a2139",
+          "surfaceContainerHighest": "#493b67"
+        }
+      }
+    ]
+  },
+  "sourceDir": "fluoromachine"
+}

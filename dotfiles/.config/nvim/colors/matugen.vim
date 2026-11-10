@@ -1,20 +1,20 @@
-hi Comment guibg=None guifg=#927481
+hi Comment guibg=None guifg=#837b8d
 
-hi Delimiter guibg=None guifg=#c9b9c0
-hi Operator guibg=None guifg=#c9b9c0
+hi Delimiter guibg=None guifg=#c1bdc6
+hi Operator guibg=None guifg=#c1bdc6
 
-hi Todo guibg=None guifg=#e4dce0
+hi Todo guibg=None guifg=#e0dee3
 
-hi Identifier guibg=None guifg=#ff8c8b
-hi Constant guibg=None guifg=#ef93a1
-hi Type guibg=None guifg=#e994b5
-hi String guibg=None guifg=#d0a900
-hi Special guibg=None guifg=#ea9b5d
-hi PreProc guibg=None guifg=#ea9b5d
-hi Function guibg=None guifg=#ff86b9
-hi Statement guibg=None guifg=#ff912f
+hi Identifier guibg=None guifg=#ff8fa2
+hi Constant guibg=None guifg=#ef96b3
+hi Type guibg=None guifg=#c3a3ea
+hi String guibg=None guifg=#e2a600
+hi Special guibg=None guifg=#f296a7
+hi PreProc guibg=None guifg=#f296a7
+hi Function guibg=None guifg=#c89dff
+hi Statement guibg=None guifg=#ff8fa5
 
 hi Error guibg=#8c1d18 guifg=#f9dedc
-hi StatusLine guibg=#ff7eb6 guifg=#161616
-hi StatusLineNC guibg=#525252 guifg=#dde1e6
-hi Selection guibg=#775162
+hi StatusLine guibg=#c4a7e7 guifg=#232136
+hi StatusLineNC guibg=#26233a guifg=#e0def4
+hi Selection guibg=#645a71

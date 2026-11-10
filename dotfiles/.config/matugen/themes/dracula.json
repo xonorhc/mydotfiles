@@ -1,0 +1,85 @@
+{
+  "id": "dracula",
+  "name": "Dracula",
+  "version": "1.0.0",
+  "author": "ExistencialistaP",
+  "description": "Dark theme for hackers, ghouls, and vampires",
+  "dark": {
+    "primary": "#bd93f9",
+    "primaryContainer": "#44475a",
+    "secondary": "#ff79c6",
+    "surfaceText": "#f8f8f2",
+    "surfaceVariantText": "#f8f8f2",
+    "backgroundText": "#f8f8f2",
+    "outline": "#6272a4",
+    "error": "#ff5555",
+    "warning": "#f1fa8c",
+    "info": "#8be9fd"
+  },
+  "light": {
+    "primary": "#6272a4",
+    "primaryContainer": "#e2e8f0",
+    "secondary": "#ff79c6",
+    "surfaceText": "#282a36",
+    "surfaceVariantText": "#282a36",
+    "backgroundText": "#282a36",
+    "outline": "#44475a",
+    "error": "#ff5555",
+    "warning": "#f1fa8c",
+    "info": "#0189cc"
+  },
+  "variants": {
+    "default": "dracula",
+    "options": [
+      {
+        "id": "dracula",
+        "name": "Dracula",
+        "dark": {
+          "primaryText": "#282a36",
+          "surface": "#21222c",
+          "surfaceVariant": "#383a59",
+          "surfaceTint": "#bd93f9",
+          "background": "#282a36",
+          "surfaceContainer": "#21222c",
+          "surfaceContainerHigh": "#383a59",
+          "surfaceContainerHighest": "#6272a4"
+        },
+        "light": {
+          "primaryText": "#f8f8f2",
+          "surface": "#ffffff",
+          "surfaceVariant": "#e2e8f0",
+          "surfaceTint": "#6272a4",
+          "background": "#f8f8f2",
+          "surfaceContainer": "#ffffff",
+          "surfaceContainerHigh": "#e2e8f0",
+          "surfaceContainerHighest": "#cbd5e1"
+        }
+      },
+      {
+        "id": "draculaAmoled",
+        "name": "Dracula Amoled",
+        "dark": {
+          "primaryText": "#000000",
+          "surface": "#121216",
+          "surfaceVariant": "#21222c",
+          "surfaceTint": "#bd93f9",
+          "background": "#000000",
+          "surfaceContainer": "#121216",
+          "surfaceContainerHigh": "#21222c",
+          "surfaceContainerHighest": "#44475a"
+        },
+        "light": {
+          "primaryText": "#f8f8f2",
+          "surface": "#ffffff",
+          "surfaceVariant": "#e2e8f0",
+          "surfaceTint": "#6272a4",
+          "background": "#f8f8f2",
+          "surfaceContainer": "#ffffff",
+          "surfaceContainerHigh": "#e2e8f0",
+          "surfaceContainerHighest": "#cbd5e1"
+        }
+      }
+    ]
+  },
+  "sourceDir": "dracula"
+}

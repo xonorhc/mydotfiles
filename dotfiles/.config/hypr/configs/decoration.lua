@@ -7,8 +7,8 @@
 
 hl.config({
 	general = {
-		gaps_in = 5,
-		gaps_out = 10,
+		gaps_in = 4,
+		gaps_out = 8,
 		border_size = 2,
 
 		col = {
@@ -31,7 +31,7 @@ hl.config({
 		shadow = {
 			enabled = true,
 			range = 30,
-			render_power = 5,
+			render_power = 4,
 			color = "rgba(00000070)",
 		},
 

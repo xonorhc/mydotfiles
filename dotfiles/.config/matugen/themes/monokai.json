@@ -1,0 +1,109 @@
+{
+  "id": "monokai",
+  "name": "Monokai",
+  "version": "1.0.0",
+  "author": "ExistencialistaP",
+  "description": "The classic vibrant color scheme for programmers and developers",
+  "dark": {
+    "primary": "#a6e22e",
+    "primaryContainer": "#383830",
+    "secondary": "#fd971f",
+    "surfaceText": "#f8f8f2",
+    "surfaceVariantText": "#f8f8f2",
+    "backgroundText": "#f8f8f2",
+    "outline": "#75715e",
+    "error": "#f92672",
+    "warning": "#e6db74",
+    "info": "#66d9ef"
+  },
+  "light": {
+    "primary": "#719e07",
+    "primaryContainer": "#e0e0d1",
+    "secondary": "#b58900",
+    "surfaceText": "#272822",
+    "surfaceVariantText": "#272822",
+    "backgroundText": "#272822",
+    "outline": "#93a1a1",
+    "error": "#dc322f",
+    "warning": "#b58900",
+    "info": "#2aa198"
+  },
+  "variants": {
+    "default": "monokai",
+    "options": [
+      {
+        "id": "monokai",
+        "name": "Monokai",
+        "dark": {
+          "primaryText": "#272822",
+          "surface": "#1e1f1c",
+          "surfaceVariant": "#272822",
+          "surfaceTint": "#a6e22e",
+          "background": "#272822",
+          "surfaceContainer": "#1e1f1c",
+          "surfaceContainerHigh": "#272822",
+          "surfaceContainerHighest": "#383830"
+        },
+        "light": {
+          "primaryText": "#f8f8f2",
+          "surface": "#ffffff",
+          "surfaceVariant": "#e0e0d1",
+          "surfaceTint": "#719e07",
+          "background": "#f8f8f2",
+          "surfaceContainer": "#ffffff",
+          "surfaceContainerHigh": "#e0e0d1",
+          "surfaceContainerHighest": "#b5b5a3"
+        }
+      },
+      {
+        "id": "monokaiPro",
+        "name": "Monokai Pro",
+        "dark": {
+          "primaryText": "#2d2a2e",
+          "surface": "#221f22",
+          "surfaceVariant": "#2d2a2e",
+          "surfaceTint": "#ffd866",
+          "background": "#2d2a2e",
+          "surfaceContainer": "#221f22",
+          "surfaceContainerHigh": "#2d2a2e",
+          "surfaceContainerHighest": "#403e41"
+        },
+        "light": {
+          "primaryText": "#f8f8f2",
+          "surface": "#ffffff",
+          "surfaceVariant": "#e0e0d1",
+          "surfaceTint": "#719e07",
+          "background": "#f8f8f2",
+          "surfaceContainer": "#ffffff",
+          "surfaceContainerHigh": "#e0e0d1",
+          "surfaceContainerHighest": "#b5b5a3"
+        }
+      },
+      {
+        "id": "monokaiAmoled",
+        "name": "Monokai Amoled",
+        "dark": {
+          "primaryText": "#000000",
+          "surface": "#121210",
+          "surfaceVariant": "#1e1f1c",
+          "surfaceTint": "#a6e22e",
+          "background": "#000000",
+          "surfaceContainer": "#121210",
+          "surfaceContainerHigh": "#1e1f1c",
+          "surfaceContainerHighest": "#383830"
+        },
+        "light": {
+          "primaryText": "#f8f8f2",
+          "surface": "#ffffff",
+          "surfaceVariant": "#e0e0d1",
+          "surfaceTint": "#719e07",
+          "background": "#f8f8f2",
+          "surfaceContainer": "#ffffff",
+          "surfaceContainerHigh": "#e0e0d1",
+          "surfaceContainerHighest": "#b5b5a3"
+        }
+      }
+    ]
+  },
+  "sourceDir": "monokai"
+}

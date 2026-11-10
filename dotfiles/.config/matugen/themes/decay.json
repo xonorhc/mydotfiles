@@ -1,0 +1,61 @@
+{
+  "id": "decayGreen",
+  "name": "Decay Green",
+  "version": "1.0.0",
+  "author": "ExistencialistaP",
+  "description": "Dark-toned theme with shades of green and optimized contrast for zero eye fatigue",
+  "dark": {
+    "primary": "#78dba9",
+    "primaryContainer": "#1c252c",
+    "secondary": "#f1cf8a",
+    "surfaceText": "#b6beca",
+    "surfaceVariantText": "#b6beca",
+    "backgroundText": "#b6beca",
+    "outline": "#384148",
+    "error": "#e05f65",
+    "warning": "#f1cf8a",
+    "info": "#74bee9"
+  },
+  "light": {
+    "primary": "#579e79",
+    "primaryContainer": "#dee1e6",
+    "secondary": "#ceac67",
+    "surfaceText": "#101419",
+    "surfaceVariantText": "#101419",
+    "backgroundText": "#101419",
+    "outline": "#8c929c",
+    "error": "#bd3c42",
+    "warning": "#ceac67",
+    "info": "#519bc6"
+  },
+  "variants": {
+    "default": "darkDecay",
+    "options": [
+      {
+        "id": "darkDecay",
+        "name": "Dark Decay",
+        "dark": {
+          "primaryText": "#101419",
+          "surface": "#0d1014",
+          "surfaceVariant": "#1c252c",
+          "surfaceTint": "#78dba9",
+          "background": "#101419",
+          "surfaceContainer": "#0d1014",
+          "surfaceContainerHigh": "#1c252c",
+          "surfaceContainerHighest": "#384148"
+        },
+        "light": {
+          "primaryText": "#dee1e6",
+          "surface": "#dee1e6",
+          "surfaceVariant": "#d2d4d6",
+          "surfaceTint": "#579e79",
+          "background": "#dee1e6",
+          "surfaceContainer": "#dee1e6",
+          "surfaceContainerHigh": "#d2d4d6",
+          "surfaceContainerHighest": "#b6b9bd"
+        }
+      }
+    ]
+  },
+  "sourceDir": "decay-green"
+}

@@ -1,0 +1,133 @@
+{
+  "id": "oxocarbon",
+  "name": "Oxocarbon",
+  "version": "1.0.0",
+  "author": "ExistencialistaP",
+  "description": "An optimized dark carbon theme with sleek accents and deep blacks",
+  "dark": {
+    "primary": "#78a9ff",
+    "primaryContainer": "#262626",
+    "secondary": "#ff7eb6",
+    "surfaceText": "#f2f4f8",
+    "surfaceVariantText": "#f2f4f8",
+    "backgroundText": "#f2f4f8",
+    "outline": "#525252",
+    "error": "#ee5396",
+    "warning": "#3ee1f5",
+    "info": "#78a9ff"
+  },
+  "light": {
+    "primary": "#0f62fe",
+    "primaryContainer": "#e0e0e0",
+    "secondary": "#d91d83",
+    "surfaceText": "#161616",
+    "surfaceVariantText": "#161616",
+    "backgroundText": "#161616",
+    "outline": "#8d8d8d",
+    "error": "#da1e28",
+    "warning": "#009d9a",
+    "info": "#0f62fe"
+  },
+  "variants": {
+    "default": "oxocarbon",
+    "options": [
+      {
+        "id": "oxocarbon",
+        "name": "Oxocarbon",
+        "dark": {
+          "primaryText": "#161616",
+          "surface": "#262626",
+          "surfaceVariant": "#393939",
+          "surfaceTint": "#78a9ff",
+          "background": "#161616",
+          "surfaceContainer": "#262626",
+          "surfaceContainerHigh": "#393939",
+          "surfaceContainerHighest": "#525252"
+        },
+        "light": {
+          "primaryText": "#f4f4f4",
+          "surface": "#ffffff",
+          "surfaceVariant": "#e0e0e0",
+          "surfaceTint": "#0f62fe",
+          "background": "#f4f4f4",
+          "surfaceContainer": "#ffffff",
+          "surfaceContainerHigh": "#e0e0e0",
+          "surfaceContainerHighest": "#c6c6c6"
+        }
+      },
+      {
+        "id": "oxocarbonBlue",
+        "name": "Oxocarbon Blue",
+        "dark": {
+          "primaryText": "#0f172a",
+          "surface": "#1e293b",
+          "surfaceVariant": "#334155",
+          "surfaceTint": "#38bdf8",
+          "background": "#0f172a",
+          "surfaceContainer": "#1e293b",
+          "surfaceContainerHigh": "#334155",
+          "surfaceContainerHighest": "#475569"
+        },
+        "light": {
+          "primaryText": "#f8fafc",
+          "surface": "#ffffff",
+          "surfaceVariant": "#e2e8f0",
+          "surfaceTint": "#0284c7",
+          "background": "#f8fafc",
+          "surfaceContainer": "#ffffff",
+          "surfaceContainerHigh": "#e2e8f0",
+          "surfaceContainerHighest": "#cbd5e1"
+        }
+      },
+      {
+        "id": "oxocarbonPink",
+        "name": "Oxocarbon Pink",
+        "dark": {
+          "primaryText": "#1a1016",
+          "surface": "#2d1b24",
+          "surfaceVariant": "#452737",
+          "surfaceTint": "#ff7eb6",
+          "background": "#1a1016",
+          "surfaceContainer": "#2d1b24",
+          "surfaceContainerHigh": "#452737",
+          "surfaceContainerHighest": "#633950"
+        },
+        "light": {
+          "primaryText": "#fff1f2",
+          "surface": "#ffffff",
+          "surfaceVariant": "#fce7f3",
+          "surfaceTint": "#db2777",
+          "background": "#fff1f2",
+          "surfaceContainer": "#ffffff",
+          "surfaceContainerHigh": "#fce7f3",
+          "surfaceContainerHighest": "#fbcfe8"
+        }
+      },
+      {
+        "id": "oxocarbonAmoled",
+        "name": "Oxocarbon Amoled",
+        "dark": {
+          "primaryText": "#000000",
+          "surface": "#0a0a0a",
+          "surfaceVariant": "#171717",
+          "surfaceTint": "#78a9ff",
+          "background": "#000000",
+          "surfaceContainer": "#0a0a0a",
+          "surfaceContainerHigh": "#171717",
+          "surfaceContainerHighest": "#262626"
+        },
+        "light": {
+          "primaryText": "#f4f4f4",
+          "surface": "#ffffff",
+          "surfaceVariant": "#e0e0e0",
+          "surfaceTint": "#0f62fe",
+          "background": "#f4f4f4",
+          "surfaceContainer": "#ffffff",
+          "surfaceContainerHigh": "#e0e0e0",
+          "surfaceContainerHighest": "#c6c6c6"
+        }
+      }
+    ]
+  },
+  "sourceDir": "oxocarbon"
+}

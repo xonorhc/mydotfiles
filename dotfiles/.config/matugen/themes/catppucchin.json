@@ -1,0 +1,157 @@
+{
+  "id": "catppuccin",
+  "name": "Catppuccin",
+  "version": "1.0.0",
+  "author": "ExistencialistaP",
+  "description": "Soothing pastel theme for the high-spirited!",
+  "dark": {
+    "primary": "#ca9ee6",
+    "primaryContainer": "#313244",
+    "secondary": "#f4b8e4",
+    "surfaceText": "#cdd6f4",
+    "surfaceVariantText": "#cdd6f4",
+    "backgroundText": "#cdd6f4",
+    "outline": "#9399b2",
+    "error": "#e78284",
+    "warning": "#e5c890",
+    "info": "#85c1dc"
+  },
+  "light": {
+    "primary": "#8839ef",
+    "primaryContainer": "#ccd0da",
+    "secondary": "#ea76cb",
+    "surfaceText": "#4c4f69",
+    "surfaceVariantText": "#4c4f69",
+    "backgroundText": "#4c4f69",
+    "outline": "#9ca0b0",
+    "error": "#d20f39",
+    "warning": "#df8e1d",
+    "info": "#209fb5"
+  },
+  "variants": {
+    "default": "mocha",
+    "options": [
+      {
+        "id": "latte",
+        "name": "Catppuccin Latte",
+        "dark": {
+          "primaryText": "#eff1f5",
+          "surface": "#e6e9ef",
+          "surfaceVariant": "#ccd0da",
+          "surfaceTint": "#8839ef",
+          "background": "#eff1f5",
+          "surfaceContainer": "#e6e9ef",
+          "surfaceContainerHigh": "#ccd0da",
+          "surfaceContainerHighest": "#acb0be"
+        },
+        "light": {
+          "primaryText": "#4c4f69",
+          "surface": "#eff1f5",
+          "surfaceVariant": "#e6e9ef",
+          "surfaceTint": "#8839ef",
+          "background": "#eff1f5",
+          "surfaceContainer": "#e6e9ef",
+          "surfaceContainerHigh": "#ccd0da",
+          "surfaceContainerHighest": "#bcc0cc"
+        }
+      },
+      {
+        "id": "frappe",
+        "name": "Catppuccin Frappé",
+        "dark": {
+          "primaryText": "#232634",
+          "surface": "#292c3c",
+          "surfaceVariant": "#303446",
+          "surfaceTint": "#ca9ee6",
+          "background": "#232634",
+          "surfaceContainer": "#292c3c",
+          "surfaceContainerHigh": "#303446",
+          "surfaceContainerHighest": "#414559"
+        },
+        "light": {
+          "primaryText": "#c6d0f5",
+          "surface": "#232634",
+          "surfaceVariant": "#292c3c",
+          "surfaceTint": "#ca9ee6",
+          "background": "#c6d0f5",
+          "surfaceContainer": "#232634",
+          "surfaceContainerHigh": "#292c3c",
+          "surfaceContainerHighest": "#51576d"
+        }
+      },
+      {
+        "id": "macchiato",
+        "name": "Catppuccin Macchiato",
+        "dark": {
+          "primaryText": "#181926",
+          "surface": "#1e2030",
+          "surfaceVariant": "#24273a",
+          "surfaceTint": "#cba6f7",
+          "background": "#181926",
+          "surfaceContainer": "#1e2030",
+          "surfaceContainerHigh": "#24273a",
+          "surfaceContainerHighest": "#363a4f"
+        },
+        "light": {
+          "primaryText": "#cad3f5",
+          "surface": "#181926",
+          "surfaceVariant": "#1e2030",
+          "surfaceTint": "#cba6f7",
+          "background": "#cad3f5",
+          "surfaceContainer": "#181926",
+          "surfaceContainerHigh": "#1e2030",
+          "surfaceContainerHighest": "#494d64"
+        }
+      },
+      {
+        "id": "mocha",
+        "name": "Catppuccin Mocha",
+        "dark": {
+          "primaryText": "#1e1e2e",
+          "surface": "#11111b",
+          "surfaceVariant": "#181825",
+          "surfaceTint": "#cba6f7",
+          "background": "#1e1e2e",
+          "surfaceContainer": "#11111b",
+          "surfaceContainerHigh": "#181825",
+          "surfaceContainerHighest": "#313244"
+        },
+        "light": {
+          "primaryText": "#cdd6f4",
+          "surface": "#1e1e2e",
+          "surfaceVariant": "#11111b",
+          "surfaceTint": "#cba6f7",
+          "background": "#cdd6f4",
+          "surfaceContainer": "#1e1e2e",
+          "surfaceContainerHigh": "#11111b",
+          "surfaceContainerHighest": "#45475a"
+        }
+      },
+      {
+        "id": "amoled",
+        "name": "Catppuccin Amoled",
+        "dark": {
+          "primaryText": "#000000",
+          "surface": "#11111b",
+          "surfaceVariant": "#181825",
+          "surfaceTint": "#cba6f7",
+          "background": "#000000",
+          "surfaceContainer": "#11111b",
+          "surfaceContainerHigh": "#181825",
+          "surfaceContainerHighest": "#313244"
+        },
+        "light": {
+          "primaryText": "#cdd6f4",
+          "surface": "#11111b",
+          "surfaceVariant": "#181825",
+          "surfaceTint": "#cba6f7",
+          "background": "#cdd6f4",
+          "surfaceContainer": "#11111b",
+          "surfaceContainerHigh": "#181825",
+          "surfaceContainerHighest": "#45475a"
+        }
+      }
+    ]
+  },
+  "sourceDir": "catppuccin"
+}

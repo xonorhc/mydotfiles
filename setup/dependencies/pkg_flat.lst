@@ -5,6 +5,7 @@ com.github.tchx84.Flatseal
 com.protonvpn.www
 com.ranfdev.DistroShelf
 com.spotify.Client
+com.stremio.Service
 com.stremio.Stremio
 io.github.flattool.Warehouse
 io.github.qwersyk.Newelle

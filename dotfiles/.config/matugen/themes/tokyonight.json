@@ -1,0 +1,109 @@
+{
+  "id": "tokyoNight",
+  "name": "Tokyo Night",
+  "version": "1.0.0",
+  "author": "ExistencialistaP",
+  "description": "A clean, dark Tokyo Night theme celebrating the lights of downtown Tokyo at night",
+  "dark": {
+    "primary": "#7aa2f7",
+    "primaryContainer": "#24283b",
+    "secondary": "#bb9af7",
+    "surfaceText": "#c0caf5",
+    "surfaceVariantText": "#c0caf5",
+    "backgroundText": "#c0caf5",
+    "outline": "#565f89",
+    "error": "#f7768e",
+    "warning": "#e0af68",
+    "info": "#7dcfff"
+  },
+  "light": {
+    "primary": "#34548a",
+    "primaryContainer": "#e1e2e7",
+    "secondary": "#5a4fcf",
+    "surfaceText": "#3760bf",
+    "surfaceVariantText": "#3760bf",
+    "backgroundText": "#3760bf",
+    "outline": "#9699a3",
+    "error": "#c53b53",
+    "warning": "#8f5e15",
+    "info": "#0064fa"
+  },
+  "variants": {
+    "default": "tokyoNight",
+    "options": [
+      {
+        "id": "tokyoNight",
+        "name": "Tokyo Night",
+        "dark": {
+          "primaryText": "#1a1b26",
+          "surface": "#24283b",
+          "surfaceVariant": "#292e42",
+          "surfaceTint": "#7aa2f7",
+          "background": "#1a1b26",
+          "surfaceContainer": "#24283b",
+          "surfaceContainerHigh": "#292e42",
+          "surfaceContainerHighest": "#414868"
+        },
+        "light": {
+          "primaryText": "#d5d6db",
+          "surface": "#e1e2e7",
+          "surfaceVariant": "#cbccd1",
+          "surfaceTint": "#34548a",
+          "background": "#d5d6db",
+          "surfaceContainer": "#e1e2e7",
+          "surfaceContainerHigh": "#cbccd1",
+          "surfaceContainerHighest": "#a8abb3"
+        }
+      },
+      {
+        "id": "tokyoNightStorm",
+        "name": "Tokyo Night Storm",
+        "dark": {
+          "primaryText": "#24283b",
+          "surface": "#1f2335",
+          "surfaceVariant": "#292e42",
+          "surfaceTint": "#7aa2f7",
+          "background": "#24283b",
+          "surfaceContainer": "#1f2335",
+          "surfaceContainerHigh": "#292e42",
+          "surfaceContainerHighest": "#414868"
+        },
+        "light": {
+          "primaryText": "#d5d6db",
+          "surface": "#e1e2e7",
+          "surfaceVariant": "#cbccd1",
+          "surfaceTint": "#34548a",
+          "background": "#d5d6db",
+          "surfaceContainer": "#e1e2e7",
+          "surfaceContainerHigh": "#cbccd1",
+          "surfaceContainerHighest": "#a8abb3"
+        }
+      },
+      {
+        "id": "tokyoNightAmoled",
+        "name": "Tokyo Night Amoled",
+        "dark": {
+          "primaryText": "#000000",
+          "surface": "#121319",
+          "surfaceVariant": "#1a1b26",
+          "surfaceTint": "#7aa2f7",
+          "background": "#000000",
+          "surfaceContainer": "#121319",
+          "surfaceContainerHigh": "#1a1b26",
+          "surfaceContainerHighest": "#292e42"
+        },
+        "light": {
+          "primaryText": "#d5d6db",
+          "surface": "#e1e2e7",
+          "surfaceVariant": "#cbccd1",
+          "surfaceTint": "#34548a",
+          "background": "#d5d6db",
+          "surfaceContainer": "#e1e2e7",
+          "surfaceContainerHigh": "#cbccd1",
+          "surfaceContainerHighest": "#a8abb3"
+        }
+      }
+    ]
+  },
+  "sourceDir": "tokyo-night"
+}

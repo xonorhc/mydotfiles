@@ -1,0 +1,133 @@
+{
+  "id": "kanagawa",
+  "name": "Kanagawa",
+  "version": "1.0.0",
+  "author": "ExistencialistaP",
+  "description": "A dark theme inspired by the famous painting The Great Wave off Kanagawa",
+  "dark": {
+    "primary": "#7e9cd8",
+    "primaryContainer": "#223249",
+    "secondary": "#957fb8",
+    "surfaceText": "#dcd7ba",
+    "surfaceVariantText": "#dcd7ba",
+    "backgroundText": "#dcd7ba",
+    "outline": "#727169",
+    "error": "#c34043",
+    "warning": "#ff9e3b",
+    "info": "#7fb4ca"
+  },
+  "light": {
+    "primary": "#2d4f67",
+    "primaryContainer": "#e4e4df",
+    "secondary": "#54546d",
+    "surfaceText": "#1f1f28",
+    "surfaceVariantText": "#1f1f28",
+    "backgroundText": "#1f1f28",
+    "outline": "#717c7c",
+    "error": "#c84053",
+    "warning": "#8b5811",
+    "info": "#125b7c"
+  },
+  "variants": {
+    "default": "kanagawaWave",
+    "options": [
+      {
+        "id": "kanagawaWave",
+        "name": "Kanagawa Wave",
+        "dark": {
+          "primaryText": "#1f1f28",
+          "surface": "#1f1f28",
+          "surfaceVariant": "#2a2a37",
+          "surfaceTint": "#7e9cd8",
+          "background": "#1f1f28",
+          "surfaceContainer": "#1f1f28",
+          "surfaceContainerHigh": "#2a2a37",
+          "surfaceContainerHighest": "#363646"
+        },
+        "light": {
+          "primaryText": "#f2ecbc",
+          "surface": "#f2ecbc",
+          "surfaceVariant": "#e4e4df",
+          "surfaceTint": "#2d4f67",
+          "background": "#f2ecbc",
+          "surfaceContainer": "#f2ecbc",
+          "surfaceContainerHigh": "#e4e4df",
+          "surfaceContainerHighest": "#dcd7ba"
+        }
+      },
+      {
+        "id": "kanagawaDragon",
+        "name": "Kanagawa Dragon",
+        "dark": {
+          "primaryText": "#12120f",
+          "surface": "#12120f",
+          "surfaceVariant": "#181816",
+          "surfaceTint": "#8ba4b0",
+          "background": "#12120f",
+          "surfaceContainer": "#12120f",
+          "surfaceContainerHigh": "#181816",
+          "surfaceContainerHighest": "#22221e"
+        },
+        "light": {
+          "primaryText": "#f2ecbc",
+          "surface": "#f2ecbc",
+          "surfaceVariant": "#e4e4df",
+          "surfaceTint": "#2d4f67",
+          "background": "#f2ecbc",
+          "surfaceContainer": "#f2ecbc",
+          "surfaceContainerHigh": "#e4e4df",
+          "surfaceContainerHighest": "#dcd7ba"
+        }
+      },
+      {
+        "id": "kanagawaLotus",
+        "name": "Kanagawa Lotus",
+        "dark": {
+          "primaryText": "#1f1f28",
+          "surface": "#f2ecbc",
+          "surfaceVariant": "#e4e4df",
+          "surfaceTint": "#2d4f67",
+          "background": "#1f1f28",
+          "surfaceContainer": "#f2ecbc",
+          "surfaceContainerHigh": "#e4e4df",
+          "surfaceContainerHighest": "#dcd7ba"
+        },
+        "light": {
+          "primaryText": "#f2ecbc",
+          "surface": "#f2ecbc",
+          "surfaceVariant": "#e4e4df",
+          "surfaceTint": "#2d4f67",
+          "background": "#f2ecbc",
+          "surfaceContainer": "#f2ecbc",
+          "surfaceContainerHigh": "#e4e4df",
+          "surfaceContainerHighest": "#dcd7ba"
+        }
+      },
+      {
+        "id": "kanagawaAmoled",
+        "name": "Kanagawa Amoled",
+        "dark": {
+          "primaryText": "#000000",
+          "surface": "#0d0d10",
+          "surfaceVariant": "#16161d",
+          "surfaceTint": "#7e9cd8",
+          "background": "#000000",
+          "surfaceContainer": "#0d0d10",
+          "surfaceContainerHigh": "#16161d",
+          "surfaceContainerHighest": "#223249"
+        },
+        "light": {
+          "primaryText": "#f2ecbc",
+          "surface": "#f2ecbc",
+          "surfaceVariant": "#e4e4df",
+          "surfaceTint": "#2d4f67",
+          "background": "#f2ecbc",
+          "surfaceContainer": "#f2ecbc",
+          "surfaceContainerHigh": "#e4e4df",
+          "surfaceContainerHighest": "#dcd7ba"
+        }
+      }
+    ]
+  },
+  "sourceDir": "kanagawa"
+}

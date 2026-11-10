@@ -1,10 +1,10 @@
 # Changes require a restart to take effect.
 
 # ------ System Locale ------
-# export LANG=en_US.UTF-8
+export LANG=en_US.UTF-8
 
 # ------ Virtualization ------
-# export LIBVIRT_DEFAULT_URI='qemu:///system'
+export LIBVIRT_DEFAULT_URI='qemu:///system'
 
 # ------ Path ------
 export PATH="$HOME/.local/share/bob/nvim-bin:$HOME/.config/hypr/scripts:$HOME/.cargo/bin:$HOME/.local/bin:$PATH"

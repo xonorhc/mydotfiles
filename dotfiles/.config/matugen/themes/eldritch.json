@@ -1,0 +1,85 @@
+{
+  "id": "eldritch",
+  "name": "Eldritch",
+  "version": "1.0.0",
+  "author": "ExistencialistaP",
+  "description": "A dark theme inspired by Lovecraftian horror with tones from the abyss",
+  "dark": {
+    "primary": "#37f499",
+    "primaryContainer": "#323449",
+    "secondary": "#04d1f9",
+    "surfaceText": "#ebfafa",
+    "surfaceVariantText": "#ebfafa",
+    "backgroundText": "#ebfafa",
+    "outline": "#5b5c66",
+    "error": "#f16c75",
+    "warning": "#f7c67f",
+    "info": "#7081d0"
+  },
+  "light": {
+    "primary": "#2dcc82",
+    "primaryContainer": "#d8e6e6",
+    "secondary": "#0396b3",
+    "surfaceText": "#171928",
+    "surfaceVariantText": "#171928",
+    "backgroundText": "#171928",
+    "outline": "#474852",
+    "error": "#cc5860",
+    "warning": "#d4a666",
+    "info": "#506299"
+  },
+  "variants": {
+    "default": "eldritch",
+    "options": [
+      {
+        "id": "eldritch",
+        "name": "Eldritch",
+        "dark": {
+          "primaryText": "#212337",
+          "surface": "#212337",
+          "surfaceVariant": "#323449",
+          "surfaceTint": "#37f499",
+          "background": "#212337",
+          "surfaceContainer": "#212337",
+          "surfaceContainerHigh": "#323449",
+          "surfaceContainerHighest": "#454759"
+        },
+        "light": {
+          "primaryText": "#ebfafa",
+          "surface": "#f0f3f4",
+          "surfaceVariant": "#e2e6e8",
+          "surfaceTint": "#2dcc82",
+          "background": "#ebfafa",
+          "surfaceContainer": "#f0f3f4",
+          "surfaceContainerHigh": "#e2e6e8",
+          "surfaceContainerHighest": "#d5d9db"
+        }
+      },
+      {
+        "id": "eldritchAmoled",
+        "name": "Eldritch Amoled",
+        "dark": {
+          "primaryText": "#000000",
+          "surface": "#11131f",
+          "surfaceVariant": "#212337",
+          "surfaceTint": "#37f499",
+          "background": "#000000",
+          "surfaceContainer": "#11131f",
+          "surfaceContainerHigh": "#212337",
+          "surfaceContainerHighest": "#323449"
+        },
+        "light": {
+          "primaryText": "#ebfafa",
+          "surface": "#f0f3f4",
+          "surfaceVariant": "#e2e6e8",
+          "surfaceTint": "#2dcc82",
+          "background": "#ebfafa",
+          "surfaceContainer": "#f0f3f4",
+          "surfaceContainerHigh": "#e2e6e8",
+          "surfaceContainerHighest": "#d5d9db"
+        }
+      }
+    ]
+  },
+  "sourceDir": "eldritch"
+}

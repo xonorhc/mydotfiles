@@ -14,6 +14,7 @@ hl.config({
 -- See https://wiki.hypr.land/Configuring/Layouts/Master-Layout/ for more
 hl.config({
 	master = {
+		new_on_top = true,
 		new_status = "master",
 	},
 })

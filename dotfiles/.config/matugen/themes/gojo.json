@@ -1,0 +1,133 @@
+{
+  "id": "jujutsuKaisenGojo",
+  "name": "Jujutsu Kaisen (Gojo)",
+  "version": "1.0.0",
+  "author": "ExistencialistaP",
+  "description": "A powerful color palette inspired by Satoru Gojo and his legendary techniques",
+  "dark": {
+    "primary": "#38bdf8",
+    "primaryContainer": "#1e293b",
+    "secondary": "#c084fc",
+    "surfaceText": "#f8fafc",
+    "surfaceVariantText": "#f8fafc",
+    "backgroundText": "#f8fafc",
+    "outline": "#64748b",
+    "error": "#f43f5e",
+    "warning": "#facc15",
+    "info": "#38bdf8"
+  },
+  "light": {
+    "primary": "#0284c7",
+    "primaryContainer": "#e2e8f0",
+    "secondary": "#9333ea",
+    "surfaceText": "#0f172a",
+    "surfaceVariantText": "#0f172a",
+    "backgroundText": "#0f172a",
+    "outline": "#94a3b8",
+    "error": "#e11d48",
+    "warning": "#ca8a04",
+    "info": "#0284c7"
+  },
+  "variants": {
+    "default": "infinity",
+    "options": [
+      {
+        "id": "infinity",
+        "name": "Infinito (Infinity)",
+        "dark": {
+          "primaryText": "#0b0f19",
+          "surface": "#111827",
+          "surfaceVariant": "#1f2937",
+          "surfaceTint": "#38bdf8",
+          "background": "#0b0f19",
+          "surfaceContainer": "#111827",
+          "surfaceContainerHigh": "#1f2937",
+          "surfaceContainerHighest": "#374151"
+        },
+        "light": {
+          "primaryText": "#f8fafc",
+          "surface": "#ffffff",
+          "surfaceVariant": "#f1f5f9",
+          "surfaceTint": "#0284c7",
+          "background": "#f8fafc",
+          "surfaceContainer": "#ffffff",
+          "surfaceContainerHigh": "#f1f5f9",
+          "surfaceContainerHighest": "#e2e8f0"
+        }
+      },
+      {
+        "id": "hollowPurple",
+        "name": "Vazio Roxo (Hollow Purple)",
+        "dark": {
+          "primaryText": "#130921",
+          "surface": "#1d1133",
+          "surfaceVariant": "#2e1b4f",
+          "surfaceTint": "#c084fc",
+          "background": "#130921",
+          "surfaceContainer": "#1d1133",
+          "surfaceContainerHigh": "#2e1b4f",
+          "surfaceContainerHighest": "#4c2885"
+        },
+        "light": {
+          "primaryText": "#faf5ff",
+          "surface": "#ffffff",
+          "surfaceVariant": "#f3e8ff",
+          "surfaceTint": "#9333ea",
+          "background": "#faf5ff",
+          "surfaceContainer": "#ffffff",
+          "surfaceContainerHigh": "#f3e8ff",
+          "surfaceContainerHighest": "#e9d5ff"
+        }
+      },
+      {
+        "id": "lapseBlue",
+        "name": "Técnica de Amplificação: Azul (Blue)",
+        "dark": {
+          "primaryText": "#081226",
+          "surface": "#102042",
+          "surfaceVariant": "#1a3469",
+          "surfaceTint": "#60a5fa",
+          "background": "#081226",
+          "surfaceContainer": "#102042",
+          "surfaceContainerHigh": "#1a3469",
+          "surfaceContainerHighest": "#254e9e"
+        },
+        "light": {
+          "primaryText": "#f0fdf4",
+          "surface": "#ffffff",
+          "surfaceVariant": "#eff6ff",
+          "surfaceTint": "#2563eb",
+          "background": "#f0fdf4",
+          "surfaceContainer": "#ffffff",
+          "surfaceContainerHigh": "#eff6ff",
+          "surfaceContainerHighest": "#dbeafe"
+        }
+      },
+      {
+        "id": "reversalRed",
+        "name": "Reversão de Técnica: Vermelho (Red)",
+        "dark": {
+          "primaryText": "#21090d",
+          "surface": "#361117",
+          "surfaceVariant": "#571c26",
+          "surfaceTint": "#f87171",
+          "background": "#21090d",
+          "surfaceContainer": "#361117",
+          "surfaceContainerHigh": "#571c26",
+          "surfaceContainerHighest": "#872b3a"
+        },
+        "light": {
+          "primaryText": "#fff1f2",
+          "surface": "#ffffff",
+          "surfaceVariant": "#ffe4e6",
+          "surfaceTint": "#dc2626",
+          "background": "#fff1f2",
+          "surfaceContainer": "#ffffff",
+          "surfaceContainerHigh": "#ffe4e6",
+          "surfaceContainerHighest": "#fecdd3"
+        }
+      }
+    ]
+  },
+  "sourceDir": "jujutsu-kaisen-gojo"
+}

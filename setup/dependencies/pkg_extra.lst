@@ -1,6 +1,5 @@
 alma-bin
 dropbox
-dsearch-bin
 lazysql
 nb
 onedrive-abraunegg
@@ -8,5 +7,7 @@ onedrive_tray-git
 peaclock
 pspg
 quarto-cli-bin
+ttf-league-gothic
 ttf-ms-fonts
+ttf-phosphor-icons
 yay-bin

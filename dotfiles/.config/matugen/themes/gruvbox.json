@@ -1,0 +1,109 @@
+{
+  "id": "gruvbox",
+  "name": "Gruvbox",
+  "version": "1.0.0",
+  "author": "ExistencialistaP",
+  "description": "Retro groove color scheme with warm earthy tones",
+  "dark": {
+    "primary": "#fabd2f",
+    "primaryContainer": "#3c3836",
+    "secondary": "#fe8019",
+    "surfaceText": "#ebdbb2",
+    "surfaceVariantText": "#ebdbb2",
+    "backgroundText": "#ebdbb2",
+    "outline": "#928374",
+    "error": "#fb4934",
+    "warning": "#fabd2f",
+    "info": "#83a598"
+  },
+  "light": {
+    "primary": "#b57614",
+    "primaryContainer": "#ebdbb2",
+    "secondary": "#af3a03",
+    "surfaceText": "#3c3836",
+    "surfaceVariantText": "#3c3836",
+    "backgroundText": "#3c3836",
+    "outline": "#7c6f64",
+    "error": "#9d0006",
+    "warning": "#b57614",
+    "info": "#076678"
+  },
+  "variants": {
+    "default": "gruvboxDark",
+    "options": [
+      {
+        "id": "gruvboxDark",
+        "name": "Gruvbox Dark",
+        "dark": {
+          "primaryText": "#282828",
+          "surface": "#3c3836",
+          "surfaceVariant": "#504945",
+          "surfaceTint": "#fabd2f",
+          "background": "#282828",
+          "surfaceContainer": "#3c3836",
+          "surfaceContainerHigh": "#504945",
+          "surfaceContainerHighest": "#665c54"
+        },
+        "light": {
+          "primaryText": "#fbf1c7",
+          "surface": "#f9f5d7",
+          "surfaceVariant": "#ebdbb2",
+          "surfaceTint": "#b57614",
+          "background": "#fbf1c7",
+          "surfaceContainer": "#f9f5d7",
+          "surfaceContainerHigh": "#ebdbb2",
+          "surfaceContainerHighest": "#d5c4a1"
+        }
+      },
+      {
+        "id": "gruvboxLight",
+        "name": "Gruvbox Light",
+        "dark": {
+          "primaryText": "#fbf1c7",
+          "surface": "#ebdbb2",
+          "surfaceVariant": "#d5c4a1",
+          "surfaceTint": "#b57614",
+          "background": "#fbf1c7",
+          "surfaceContainer": "#ebdbb2",
+          "surfaceContainerHigh": "#d5c4a1",
+          "surfaceContainerHighest": "#bdae93"
+        },
+        "light": {
+          "primaryText": "#282828",
+          "surface": "#f9f5d7",
+          "surfaceVariant": "#ebdbb2",
+          "surfaceTint": "#b57614",
+          "background": "#282828",
+          "surfaceContainer": "#f9f5d7",
+          "surfaceContainerHigh": "#ebdbb2",
+          "surfaceContainerHighest": "#d5c4a1"
+        }
+      },
+      {
+        "id": "gruvboxAmoled",
+        "name": "Gruvbox Amoled",
+        "dark": {
+          "primaryText": "#000000",
+          "surface": "#1d2021",
+          "surfaceVariant": "#282828",
+          "surfaceTint": "#fabd2f",
+          "background": "#000000",
+          "surfaceContainer": "#1d2021",
+          "surfaceContainerHigh": "#282828",
+          "surfaceContainerHighest": "#3c3836"
+        },
+        "light": {
+          "primaryText": "#fbf1c7",
+          "surface": "#f9f5d7",
+          "surfaceVariant": "#ebdbb2",
+          "surfaceTint": "#b57614",
+          "background": "#fbf1c7",
+          "surfaceContainer": "#f9f5d7",
+          "surfaceContainerHigh": "#ebdbb2",
+          "surfaceContainerHighest": "#d5c4a1"
+        }
+      }
+    ]
+  },
+  "sourceDir": "gruvbox"
+}

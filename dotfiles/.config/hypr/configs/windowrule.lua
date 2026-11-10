@@ -59,7 +59,8 @@ hl.window_rule({
 hl.window_rule({
 	name = "float-dialogs-title",
 	match = {
-		title = "^(Open|Open File|Select a File|Choose wallpaper|Open Folder|Save As|Library|File Upload|Authentication Required|Add Folder to Workspace|Choose Files|Confirm to replace files|File Operation Progress)(.*)$|^(.*dialog.*)$",
+		title =
+		"^(Open|Open File|Select a File|Choose wallpaper|Open Folder|Save As|Library|File Upload|Authentication Required|Add Folder to Workspace|Choose Files|Confirm to replace files|File Operation Progress)(.*)$|^(.*dialog.*)$",
 	},
 	float = true,
 	center = true,
@@ -81,7 +82,8 @@ hl.window_rule({
 hl.window_rule({
 	name = "idle_inhibit",
 	match = {
-		class = "^(.*celluloid.*)$|^(.*mpv.*)$|^(.*vlc.*)$|^(.*[Ss]potify.*)$|^(.*LibreWolf.*)$|^(.*floorp.*)$|^(.*brave-browser.*)$|^(.*firefox.*)$|^(.*chromium.*)$|^(.*zen.*)$|^(.*vivaldi.*)$",
+		class =
+		"^(.*celluloid.*)$|^(.*mpv.*)$|^(.*vlc.*)$|^(.*[Ss]potify.*)$|^(.*LibreWolf.*)$|^(.*floorp.*)$|^(.*brave-browser.*)$|^(.*firefox.*)$|^(.*chromium.*)$|^(.*zen.*)$|^(.*vivaldi.*)$",
 	},
 	idle_inhibit = "fullscreen",
 })
@@ -95,7 +97,8 @@ hl.window_rule({
 hl.window_rule({
 	name = "idle_youtube",
 	match = {
-		class = "^(.*LibreWolf.*)$|^(.*floorp.*)$|^(.*brave-browser.*)$|^(.*firefox.*)$|^(.*chromium.*)$|^(.*zen.*)$|^(.*vivaldi.*)$",
+		class =
+		"^(.*LibreWolf.*)$|^(.*floorp.*)$|^(.*brave-browser.*)$|^(.*firefox.*)$|^(.*chromium.*)$|^(.*zen.*)$|^(.*vivaldi.*)$",
 		title = ".*YouTube.*",
 	},
 	idle_inhibit = "focus",
@@ -175,7 +178,8 @@ hl.window_rule({
 -- Disable blur for web browser
 hl.window_rule({
 	match = {
-		class = "^(.*LibreWolf.*)$|^(.*floorp.*)$|^(.*brave-browser.*)$|^(.*firefox.*)$|^(.*chromium.*)$|^(.*zen.*)$|^(.*vivaldi.*)$",
+		class =
+		"^(.*LibreWolf.*)$|^(.*floorp.*)$|^(.*brave-browser.*)$|^(.*firefox.*)$|^(.*chromium.*)$|^(.*zen.*)$|^(.*vivaldi.*)$",
 	},
 	no_blur = true,
 })
@@ -366,39 +370,8 @@ local selectionRule = hl.layer_rule({
 	no_anim = true,
 })
 
--- Enable blur and ignore_alpha for rofi
-hl.layer_rule({
-	match = { namespace = "rofi" },
-	blur = true,
-	ignore_alpha = 0.5,
-})
+-- DMS-RULE: id=dms-floating-windows, name=DMS Floating Windows
+hl.window_rule({ match = { class = "^(dev\\.duxlabs\\.shell|com\\.danklinux\\.dms)$" }, float = true })
 
--- Swaync rule
-hl.layer_rule({
-	match = { namespace = "swaync-control-center" },
-	animation = "slide left",
-	dim_around = true,
-	blur = true,
-	ignore_alpha = 0.2,
-})
-
-hl.layer_rule({
-	match = { namespace = "swaync-notification-window" },
-	blur = true,
-	ignore_alpha = 0.2,
-})
-
--- Wlogout rule
-hl.layer_rule({
-	name = "logout_dialog_style",
-	match = { namespace = "logout_dialog" },
-	blur = true,
-	ignore_alpha = 0.0,
-})
-
--- DMS
-hl.layer_rule({
-	name = "no-anim-for-dms",
-	match = { namespace = "^(dms)$" },
-	no_anim = true,
-})
+-- DMS-RULE: id=dms-window-opaque, name=DMS Window Opaque
+hl.window_rule({ match = { class = "^(dev\\.duxlabs\\.shell|com\\.danklinux\\.dms)$" }, opaque = true })

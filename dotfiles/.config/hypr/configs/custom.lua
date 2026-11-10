@@ -9,4 +9,5 @@
 -- 	hl.exec_cmd("sleep 300 && " .. Run .. "flatpak run org.qbittorrent.qBittorrent")
 -- end)
 
+-- hl.env("NVIM_APPNAME", "nvim-nvchad")
 -- hl.env("NVIM_APPNAME", "nvim-astro6")

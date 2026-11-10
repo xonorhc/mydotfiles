@@ -3,41 +3,41 @@
 " -----------------------------------------------------------------------------
 
 " Colors
-set default-bg              "rgba(22, 22, 22, 1)"
-set default-fg              "#ff7eb6"
+set default-bg              "rgba(35, 33, 54, 1)"
+set default-fg              "#c4a7e7"
 
-set statusbar-bg            "#161616"
-set statusbar-fg            "#ff7eb6"
+set statusbar-bg            "#232136"
+set statusbar-fg            "#c4a7e7"
 
-set inputbar-bg             "#161616"
-set inputbar-fg             "#ff7eb6"
+set inputbar-bg             "#232136"
+set inputbar-fg             "#c4a7e7"
 
 set notification-error-bg   "#601410"
-set notification-error-fg   "#ee5396"
+set notification-error-fg   "#eb6f92"
 
-set notification-warning-bg "#525252"
+set notification-warning-bg "#26233a"
 set notification-warning-fg "#8c1d18"
 
-set highlight-color         "#525252"
-set highlight-active-color  "#ff7eb6"
+set highlight-color         "#26233a"
+set highlight-active-color  "#c4a7e7"
 
-set completion-highlight-fg "#161616"
-set completion-highlight-bg #ff7eb6""
+set completion-highlight-fg "#232136"
+set completion-highlight-bg #c4a7e7""
 
-set completion-bg           "#161616"
-set completion-fg           "#ff7eb6"
+set completion-bg           "#232136"
+set completion-fg           "#c4a7e7"
 
-set notification-bg         "#161616"
-set notification-fg         "#ff7eb6"
+set notification-bg         "#232136"
+set notification-fg         "#c4a7e7"
 
 set recolor                 "true"
-set recolor-lightcolor      "rgba(22, 22, 22, 1)"
-set recolor-darkcolor       "#ff7eb6"
+set recolor-lightcolor      "rgba(35, 33, 54, 1)"
+set recolor-darkcolor       "#c4a7e7"
 set recolor-reverse-video   "true"
 set recolor-keephue         "true"
 
-set default-bg              "rgba(22, 22, 22, 1)"
-set recolor-lightcolor      "rgba(22, 22, 22, 1)"
+set default-bg              "rgba(35, 33, 54, 1)"
+set recolor-lightcolor      "rgba(35, 33, 54, 1)"
 
 " Clipboard
 set selection-clipboard clipboard
