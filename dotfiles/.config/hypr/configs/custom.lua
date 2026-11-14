@@ -10,3 +10,6 @@
 -- end)
 
 -- hl.env("NVIM_APPNAME", "nvim-astro6")
+
+-- hl.workspace_rule({ workspace = "m[eDP-1]", layout = "master", layout_opts = { orientation = "left" } })
+-- hl.workspace_rule({ workspace = "m[HDMI-A-1]", layout = "scrolling" })

@@ -1,14 +1,14 @@
 {
-	"name": "My dotfiles DEV",
+	"name": "My Dotfiles DEV - Rofi",
 	"id": "com.xonorhc.dotfiles.rofi.dev",
-	"description": "",
-	"version":"0.0.1",
+	"description": "Arch/Hyprland with Rofi",
+	"version":"1.0.0",
 	"author": "Anachronox",
 	"homepage": "https://github.com/xonorhc/mydotfiles",
 	"dependencies": "",
-	"source": ".mydotfiles",
+	"source": "Templates/mydotfiles-rofi",
 	"subfolder": "dotfiles",
-	"setupscript":"setup.sh",
+	"setupscript":"",
 	"restore":[],
 	"settings":[]
 }

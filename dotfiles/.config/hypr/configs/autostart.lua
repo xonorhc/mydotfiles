@@ -8,7 +8,6 @@
 
 hl.on("hyprland.start", function()
 	--  Core Components
-	hl.exec_cmd(Run .. "/usr/lib/polkit-gnome/polkit-gnome-authentication-agent-1")
 	hl.exec_cmd(Run .. "waybar")
 	hl.exec_cmd(Run .. "swaync")
 	hl.exec_cmd(Run .. "hypridle")
@@ -17,7 +16,7 @@ hl.on("hyprland.start", function()
 	hl.exec_cmd(Run .. "wl-paste --type text --watch cliphist store")
 	hl.exec_cmd(Run .. "wl-paste --type image --watch cliphist store")
 	--  Optional / Utilities
-	hl.exec_cmd("[workspace special:btop silent] sleep 2 && uwsm app -- kitty --class btop-monitor -e btop")
+	hl.exec_cmd("sleep 2 && " .. Run .. Terminal .. " -e btop", { workspace = "special:btop silent" })
 	--  Finalize Session
 	hl.exec_cmd("uwsm finalize")
 end)
