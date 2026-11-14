@@ -32,7 +32,7 @@ export GDK_SCALE=1
 # ------ NVIDIA Specific ------
 export LIBVA_DRIVER_NAME=nvidia
 export __GLX_VENDOR_LIBRARY_NAME=nvidia
-export WLR_DRM_DEVICES=/dev/dri/card1:/dev/dri/card0
+# export WLR_DRM_DEVICES=/dev/dri/card1:/dev/dri/card0
 
 # ------ Theming Related Variables ------
 export XCURSOR_THEME=Bibata-Modern-Ice

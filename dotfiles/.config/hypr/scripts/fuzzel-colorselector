@@ -42,13 +42,12 @@ fi
 
 notify-send "Color Selector" "Generating theme for $hex_color..." --icon=color-management
 
-matugen -t scheme-fidelity \
+matugen -t scheme-vibrant \
+  --contrast -0.05 \
   -m dark \
-  -r triangle \
   --continue-on-error \
   --fallback-color "#bd93f9" \
   --lightness-dark -0.05 \
-  --contrast 0.05 \
   color hex "$hex_color"
 
 notify-send "Color Selector" "Color $hex_color applied successfully!" -i color-select

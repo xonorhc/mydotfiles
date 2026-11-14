@@ -25,17 +25,17 @@ hash = "7c84fff414a652c86c44523dbb08026f"
 
 [[plugin.deps]]
 use = "yazi-rs/plugins:git"
-rev = "896fa5a"
+rev = "1ef5fe0"
 hash = "347cc6b190eb0c2fd60513cc7ae37412"
 
 [[plugin.deps]]
 use = "yazi-rs/plugins:mount"
-rev = "896fa5a"
-hash = "ba1a606728adb75b091b6eaf3fd60372"
+rev = "1ef5fe0"
+hash = "f0dcc0ea71d5c59ce0d527f4b8a3937b"
 
 [[plugin.deps]]
 use = "yazi-rs/plugins:no-status"
-rev = "896fa5a"
+rev = "1ef5fe0"
 hash = "3e023d31f29201efdac2a6ae35fedb78"
 
 [flavor]

@@ -111,7 +111,7 @@ hl.bind(mainMod .. "+ COMMA", layout_bind({
 
 hl.bind(mainMod .. "+ PERIOD", layout_bind({
     scrolling = hl.dsp.layout("swapcol r"),   -- Scrolling: swap column with right one
-    dwindle   = hl.dsp.layout("togglesplit"), -- Dwindle: toggle window split
+    dwindle   = hl.dsp.layout("movetoroot active stable"), -- Dwindle: toggle window split
     monocle   = hl.dsp.layout("cyclenext"),   -- Monocle and master: cycle next window
     master    = hl.dsp.layout("swapnext"),
 }))
