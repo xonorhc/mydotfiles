@@ -10,6 +10,7 @@
     },
     "min-length": 7,
     "max-length": 7,
-		"tooltip": false
+		"tooltip": true,
+    "on-click": "uwsm app -- kitty --class kitty-floating -e btop",
   }
 }

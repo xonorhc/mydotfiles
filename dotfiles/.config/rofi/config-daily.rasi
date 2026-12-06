@@ -5,7 +5,7 @@
 * {
     border-radius: 2em; 
     border-width: 1px; 
-    font: "Fira Sans 11";
+    font: "GeistMono Nerd Font Mono 11";
     color11: @primary;
     color5: @on-primary-fixed;
     foreground: @on-surface;

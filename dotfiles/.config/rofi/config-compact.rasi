@@ -12,7 +12,7 @@
 /* ---- Configuration ---- */
 configuration {
     modi:                       "drun,filebrowser,window,run";
-    font:                       "Fira Sans 11";
+    font:                       "GeistMono Nerd Font Mono 11";
     show-icons:                 true;
     icon-theme:                 "Tela-circle-dracula";
     display-drun:                " ";

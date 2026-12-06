@@ -6,7 +6,7 @@
     "format-icons": {
       "default": "󰾆",
       "performance": "",
-      "balanced": "",
+      "balanced": "",
       "power-saver": "",
     },
     "on-scroll-up": "true",
@@ -18,5 +18,7 @@
       "balanced": "powerprofilesctl set balanced",
       "power-saver": "powerprofilesctl set power-saver",
     },
+    "min-length": 2,
+    "max-length": 2,
   },
 }

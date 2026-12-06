@@ -2,8 +2,8 @@
 * Css Colors
 * Generated with Matugen
 */
-@define-color blur_background rgba(52, 55, 70, 0.3);
-@define-color blur_background8 rgba(52, 55, 70, 0.8);
+@define-color blur_background rgba(68, 71, 90, 0.3);
+@define-color blur_background8 rgba(68, 71, 90, 0.8);
 
     @define-color background #282a36;
 
@@ -19,13 +19,13 @@
 
     @define-color on_background #f8f8f2;
 
-    @define-color on_error #ffffff;
+    @define-color on_error #191a21;
 
-    @define-color on_error_container #ff5555;
+    @define-color on_error_container #f8f8f2;
 
     @define-color on_primary #191a21;
 
-    @define-color on_primary_container #ffffff;
+    @define-color on_primary_container #f8f8f2;
 
     @define-color on_primary_fixed #191a21;
 
@@ -33,7 +33,7 @@
 
     @define-color on_secondary #191a21;
 
-    @define-color on_secondary_container #ffffff;
+    @define-color on_secondary_container #f8f8f2;
 
     @define-color on_secondary_fixed #191a21;
 
@@ -45,7 +45,7 @@
 
     @define-color on_tertiary #191a21;
 
-    @define-color on_tertiary_container #ffffff;
+    @define-color on_tertiary_container #f8f8f2;
 
     @define-color on_tertiary_fixed #191a21;
 
@@ -63,7 +63,7 @@
 
     @define-color primary_fixed_dim #8be9fd;
 
-    @define-color scrim #000000;
+    @define-color scrim #191a21;
 
     @define-color secondary #ff79c6;
 
@@ -73,19 +73,19 @@
 
     @define-color secondary_fixed_dim #94a2d5;
 
-    @define-color shadow #000000;
+    @define-color shadow #191a21;
 
     @define-color source_color #bd93f9;
 
-    @define-color surface #343746;
+    @define-color surface #44475a;
 
-    @define-color surface_bright #44475a;
+    @define-color surface_bright #565a70;
 
-    @define-color surface_container #282a36;
+    @define-color surface_container #343746;
 
-    @define-color surface_container_high #343746;
+    @define-color surface_container_high #44475a;
 
-    @define-color surface_container_highest #44475a;
+    @define-color surface_container_highest #565a70;
 
     @define-color surface_container_low #282a36;
 

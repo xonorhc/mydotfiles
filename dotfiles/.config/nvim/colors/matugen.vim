@@ -14,7 +14,7 @@ hi PreProc guibg=None guifg=#8be9fd
 hi Function guibg=None guifg=#bd93f9
 hi Statement guibg=None guifg=#ff79c6
 
-hi Error guibg=#442726 guifg=#ff5555
+hi Error guibg=#442726 guifg=#f8f8f2
 hi StatusLine guibg=#bd93f9 guifg=#191a21
-hi StatusLineNC guibg=#44475a guifg=#ffffff
+hi StatusLineNC guibg=#44475a guifg=#f8f8f2
 hi Selection guibg=#44475a

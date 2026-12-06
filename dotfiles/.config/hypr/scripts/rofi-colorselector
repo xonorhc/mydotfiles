@@ -51,9 +51,9 @@ try:
         [
             "matugen",
             "-t", "scheme-vibrant",
-            "--contrast", "0.1",
+            "--contrast", "0.10",
             "-m", "dark",
-            "--lightness-dark", "0.05",
+            "--lightness-dark", "-0.05",
             "color",
             "hex", hex_color,
         ],

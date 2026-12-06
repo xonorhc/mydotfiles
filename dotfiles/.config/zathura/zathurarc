@@ -12,7 +12,7 @@ set statusbar-fg            "#bd93f9"
 set inputbar-bg             "#191a21"
 set inputbar-fg             "#bd93f9"
 
-set notification-error-bg   "#ffffff"
+set notification-error-bg   "#191a21"
 set notification-error-fg   "#ff5555"
 
 set notification-warning-bg "#bd93f9"

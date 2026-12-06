@@ -10,6 +10,7 @@
     },
     "min-length": 7,
     "max-length": 7,
-		"tooltip-format": "Memory Used: {used:0.0f}/{total:0.0f} GiB"
+		"tooltip-format": "Memory Used: {used:0.0f}/{total:0.0f} GiB",
+    "on-click": "uwsm app -- kitty --class kitty-floating -e btop",
   }
 }

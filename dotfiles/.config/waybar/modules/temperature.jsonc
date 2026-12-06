@@ -12,6 +12,7 @@
     "max-length": 7,
     "hwmon-path-abs": "/sys/devices/platform/coretemp.0/hwmon",
     "input-filename": "temp1_input",
-    "tooltip-format": "Fahrenheit: {temperatureF}°F"
+    "tooltip-format": "Fahrenheit: {temperatureF}°F",
+    "on-click": "uwsm app -- kitty --class kitty-floating -e btop",
   }
 }

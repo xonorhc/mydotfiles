@@ -36,8 +36,8 @@ padding = { open = "█", close = "█" }
 # : Tabs [[[
 
 [tabs]
-active    = { fg = "#bd93f9", bold = true, bg = "#343746" }
-inactive  = { fg = "#ff79c6", bg = "#343746" }
+active    = { fg = "#bd93f9", bold = true, bg = "#44475a" }
+inactive  = { fg = "#ff79c6", bg = "#44475a" }
 sep_inner = { open = "[", close = "]" }
 
 # : ]]]
@@ -76,8 +76,8 @@ perm_sep   = { fg = "#660de6" }
 
 # Progress
 progress_label  = { bold = true }
-progress_normal = { fg = "#bd93f9", bg = "#44475a" }
-progress_error  = { fg = "#ff5555", bg = "#44475a" }
+progress_normal = { fg = "#bd93f9", bg = "#565a70" }
+progress_error  = { fg = "#ff5555", bg = "#565a70" }
 
 # : ]]]
 
@@ -86,7 +86,7 @@ progress_error  = { fg = "#ff5555", bg = "#44475a" }
 
 [which]
 cols = 3
-mask = { bg = "#44475a" }
+mask = { bg = "#565a70" }
 cand = { fg = "#bd93f9" }
 rest = { fg = "#191a21" }
 desc = { fg = "#f8f8f2" }
@@ -172,7 +172,7 @@ rules = [
 
     # Special files
     { url = "*", is = "orphan", bg = "#442726" },
-    { url = "*", is = "exec", fg = "#ff5555" },
+    { url = "*", is = "exec", fg = "#f8f8f2" },
 
     # Fallback
     { url = "*", fg = "#f8f8f2" },

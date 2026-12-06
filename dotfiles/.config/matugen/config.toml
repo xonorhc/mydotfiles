@@ -75,9 +75,14 @@ input_path = './templates/nvim-colors.vim'
 output_path = '~/.config/nvim/colors/matugen.vim'
 post_hook = 'pkill -SIGUSR1 nvim'
 
-# [templates.nvim-astro6]
-# input_path = './templates/nvim-base16.lua'
-# output_path = '~/.config/nvim-astro6/lua/plugins/matugen-rofi-astro6.lua'
+# [templates.neovim]
+# input_path = "~/.config/matugen/templates/nvim-colors.json"
+# output_path = "~/.cache/matugen/nvim-colors.json"
+# post_hook = "pkill -SIGUSR1 nvim"
+
+# [templates.base16]
+# input_path = './templates/base16.yaml'
+# output_path = '~/.cache/matugen/base16.yaml'
 
 # [templates.nvim-nvchad]
 # input_path = './templates/nvim-base46.lua'

@@ -3,7 +3,7 @@ themes {
         // Text: readable content on surfaces
         text_unselected {
             base        248 248 242
-            background  40 42 54
+            background  52 55 70
             emphasis_0  189 147 249
             emphasis_1  255 121 198
             emphasis_2  139 233 253
@@ -11,7 +11,7 @@ themes {
         }
         text_selected {
             base        248 248 242
-            background  52 55 70
+            background  68 71 90
             emphasis_0  189 147 249
             emphasis_1  255 121 198
             emphasis_2  139 233 253
@@ -29,7 +29,7 @@ themes {
         }
         ribbon_unselected {
             base        148 162 213
-            background  52 55 70
+            background  68 71 90
             emphasis_0  255 85 85
             emphasis_1  248 248 242
             emphasis_2  189 147 249
@@ -47,7 +47,7 @@ themes {
         }
         table_cell_selected {
             base        248 248 242
-            background  52 55 70
+            background  68 71 90
             emphasis_0  189 147 249
             emphasis_1  255 121 198
             emphasis_2  139 233 253
@@ -55,7 +55,7 @@ themes {
         }
         table_cell_unselected {
             base        248 248 242
-            background  40 42 54
+            background  52 55 70
             emphasis_0  189 147 249
             emphasis_1  255 121 198
             emphasis_2  139 233 253
@@ -65,7 +65,7 @@ themes {
         // List
         list_selected {
             base        248 248 242
-            background  52 55 70
+            background  68 71 90
             emphasis_0  189 147 249
             emphasis_1  255 121 198
             emphasis_2  139 233 253
@@ -73,7 +73,7 @@ themes {
         }
         list_unselected {
             base        248 248 242
-            background  40 42 54
+            background  52 55 70
             emphasis_0  189 147 249
             emphasis_1  255 121 198
             emphasis_2  139 233 253
@@ -103,14 +103,14 @@ themes {
             base        255 121 198
             background  0
             emphasis_0  139 233 253
-            emphasis_1  40 42 54
+            emphasis_1  52 55 70
             emphasis_2  68 71 90
             emphasis_3  189 147 249
         }
         exit_code_error {
             base        255 85 85
             background  0
-            emphasis_0  255 85 85
+            emphasis_0  248 248 242
             emphasis_1  0
             emphasis_2  0
             emphasis_3  0
