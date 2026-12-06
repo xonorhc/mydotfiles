@@ -30,8 +30,9 @@
 }
 
 window#waybar {
-  background-color: alpha(@surface_container_lowest, 0.9);
+  background-color: rgba(0, 0, 0, 0.4);
   border-bottom: 0px solid #ffffff;
+  /* color: #FFFFFF; */
   transition-property: background-color;
   transition-duration: 0.5s;
 }

@@ -10,3 +10,8 @@
 -- hl.on("hyprland.start", function()
 -- 	hl.exec_cmd("sleep 300 && " .. Run .. "flatpak run org.qbittorrent.qBittorrent")
 -- end)
+
+-- hl.bind("CTRL + H", hl.dsp.send_shortcut({ mods = "", key = "LEFT" }))
+-- hl.bind("CTRL + J", hl.dsp.send_shortcut({ mods = "", key = "DOWN" }))
+-- hl.bind("CTRL + K", hl.dsp.send_shortcut({ mods = "", key = "UP" }))
+-- hl.bind("CTRL + L", hl.dsp.send_shortcut({ mods = "", key = "RIGHT" }))
