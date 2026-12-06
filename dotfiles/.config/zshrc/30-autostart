@@ -43,3 +43,17 @@ function y() {
 	[ "$cwd" != "$PWD" ] && [ -d "$cwd" ] && builtin cd -- "$cwd"
 	command rm -f -- "$tmp"
 }
+
+# -----------------------------------------------------
+# Zellij autostart
+# -----------------------------------------------------
+# Disable with:
+export DISABLE_ZELLIJ=1
+
+if [[ -o interactive ]] &&
+   [[ -t 0 && -t 1 ]] &&
+   [[ -z "$ZELLIJ" ]] &&
+   [[ -z "$DISABLE_ZELLIJ" ]] &&
+   command -v zellij >/dev/null 2>&1; then
+    exec zellij
+fi
