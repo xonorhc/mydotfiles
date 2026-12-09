@@ -1,102 +1,102 @@
 image = "Null"
 
-background = "#2c2a37"
+background = "#282a36"
 
-error = "#fd4e80"
+error = "#ff5555"
 
-error_container = "#45282e"
+error_container = "#442726"
 
-inverse_on_surface = "#2c2a37"
+inverse_on_surface = "#282a36"
 
-inverse_primary = "#bc91f9"
+inverse_primary = "#bd93f9"
 
-inverse_surface = "#f6f7f2"
+inverse_surface = "#f8f8f2"
 
-on_background = "#f6f7f2"
+on_background = "#f8f8f2"
 
-on_error = "#1c1b22"
+on_error = "#191a21"
 
-on_error_container = "#f6f7f2"
+on_error_container = "#f8f8f2"
 
-on_primary = "#1c1b22"
+on_primary = "#191a21"
 
-on_primary_container = "#f6f7f2"
+on_primary_container = "#f8f8f2"
 
-on_primary_fixed = "#1c1b22"
+on_primary_fixed = "#191a21"
 
-on_primary_fixed_variant = "#4a475b"
+on_primary_fixed_variant = "#44475a"
 
-on_secondary = "#1c1b22"
+on_secondary = "#191a21"
 
-on_secondary_container = "#f6f7f2"
+on_secondary_container = "#f8f8f2"
 
-on_secondary_fixed = "#1c1b22"
+on_secondary_fixed = "#191a21"
 
-on_secondary_fixed_variant = "#4a475b"
+on_secondary_fixed_variant = "#44475a"
 
-on_surface = "#f6f7f2"
+on_surface = "#f8f8f2"
 
-on_surface_variant = "#9f9cd4"
+on_surface_variant = "#94a2d5"
 
-on_tertiary = "#1c1b22"
+on_tertiary = "#191a21"
 
-on_tertiary_container = "#f6f7f2"
+on_tertiary_container = "#f8f8f2"
 
-on_tertiary_fixed = "#1c1b22"
+on_tertiary_fixed = "#191a21"
 
-on_tertiary_fixed_variant = "#4a475b"
+on_tertiary_fixed_variant = "#44475a"
 
-outline = "#6e6ca3"
+outline = "#6272a4"
 
-outline_variant = "#4a475b"
+outline_variant = "#44475a"
 
-primary = "#bc91f9"
+primary = "#bd93f9"
 
-primary_container = "#4a475b"
+primary_container = "#44475a"
 
-primary_fixed = "#bc91f9"
+primary_fixed = "#bd93f9"
 
-primary_fixed_dim = "#a7e2ff"
+primary_fixed_dim = "#8be9fd"
 
-scrim = "#1c1b22"
+scrim = "#191a21"
 
-secondary = "#ef7ce7"
+secondary = "#ff79c6"
 
-secondary_container = "#4a475b"
+secondary_container = "#44475a"
 
-secondary_fixed = "#ef7ce7"
+secondary_fixed = "#ff79c6"
 
-secondary_fixed_dim = "#9f9cd4"
+secondary_fixed_dim = "#94a2d5"
 
-shadow = "#1c1b22"
+shadow = "#191a21"
 
-source_color = "#bc91f9"
+source_color = "#bd93f9"
 
-surface = "#4a475b"
+surface = "#44475a"
 
-surface_bright = "#5d5971"
+surface_bright = "#565a70"
 
-surface_container = "#393747"
+surface_container = "#343746"
 
-surface_container_high = "#4a475b"
+surface_container_high = "#44475a"
 
-surface_container_highest = "#5d5971"
+surface_container_highest = "#565a70"
 
-surface_container_low = "#2c2a37"
+surface_container_low = "#282a36"
 
-surface_container_lowest = "#211f2a"
+surface_container_lowest = "#1e1f29"
 
-surface_dim = "#2c2a37"
+surface_dim = "#282a36"
 
-surface_tint = "#bc91f9"
+surface_tint = "#bd93f9"
 
-surface_variant = "#4a475b"
+surface_variant = "#44475a"
 
-tertiary = "#a7e2ff"
+tertiary = "#8be9fd"
 
-tertiary_container = "#4a475b"
+tertiary_container = "#44475a"
 
-tertiary_fixed = "#a7e2ff"
+tertiary_fixed = "#8be9fd"
 
-tertiary_fixed_dim = "#9f9cd4"
+tertiary_fixed_dim = "#94a2d5"
 

@@ -12,7 +12,7 @@
 /* ---- Configuration ---- */
 configuration {
     modi:                       "drun,filebrowser,window,run";
-    font:                       "GeistMono Nerd Font Mono 11";
+    font:                       "JetBrainsMono Nerd Font 11";
     show-icons:                 true;
     display-drun:                " ";
     display-run:                 " ";

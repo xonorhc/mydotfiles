@@ -29,16 +29,16 @@ hl.config({
 		inactive_opacity = 0.9,
 
 		shadow = {
-			enabled      = false,
-			range        = 4,
-			render_power = 3,
+			enabled      = true,
+			range        = 32,
+			render_power = 2,
 			color        = "rgba(00000050)",
 		},
 
 		blur = {
-			enabled  = false,
-			size     = 3,
-			passes   = 1,
+			enabled  = true,
+			size     = 4,
+			passes   = 4,
 			vibrancy = 0.1696,
 		},
 	},
