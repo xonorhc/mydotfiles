@@ -20,7 +20,7 @@
 
 # [theme.templates.user.nvim-astro6]
 # input_path = '~/.config/noctalia/templates/nvim-base16.lua'
-# output_path = '~/.config/nvim-astro6/lua/plugins/matugen.lua'
+# output_path = '~/.config/nvim-astro6/lua/plugins/matugen-noctalia-astro6.lua'
 
 # [theme.templates.user.nvim-nvchad]
 # input_path = '~/.config/noctalia/templates/nvim-base46.lua'
