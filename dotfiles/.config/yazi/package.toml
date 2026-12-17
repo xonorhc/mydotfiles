@@ -38,5 +38,25 @@ use = "yazi-rs/plugins:no-status"
 rev = "97fc4fe"
 hash = "3e023d31f29201efdac2a6ae35fedb78"
 
+[[plugin.deps]]
+use = "yazi-rs/plugins:diff"
+rev = "a2dbdf0"
+hash = "14558d2829c0aa05e99c57de8f74d199"
+
+[[plugin.deps]]
+use = "AnirudhG07/archivemount"
+rev = "f5c5c5c"
+hash = "89487f3b53bdf605e990a9575ec244d5"
+
+[[plugin.deps]]
+use = "yazi-rs/plugins:vcs-files"
+rev = "a2dbdf0"
+hash = "4f2a05edce73aef2bceb2ee2c134c8f2"
+
+[[plugin.deps]]
+use = "WhoSowSee/whatchanged"
+rev = "52e3b31"
+hash = "e84498369684ace868e85340e988a14"
+
 [flavor]
 deps = []
