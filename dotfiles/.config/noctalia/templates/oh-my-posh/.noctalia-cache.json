@@ -1,0 +1,10 @@
+{
+  "files": {
+    "README.md": "415a904288b5947eb2bde0cbf0569fff",
+    "apply.py": "d5e52b1635530c1fc92c3514ccde9e6d",
+    "palette.json": "e07a3ef253c7b6fd905b7db5e7845254",
+    "template.toml": "2032c2337a44eb2327242097644becb4",
+    "test_apply.py": "415d5533d4f5932883baf0f24f5b7808"
+  },
+  "version": 1
+}

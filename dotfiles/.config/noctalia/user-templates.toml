@@ -18,15 +18,12 @@
 # output_path = '~/.cache/terminal-sequences'
 # post_hook = 'tee /dev/pts/[0-9]* < ~/.cache/terminal-sequences'
 
-# [theme.templates.user.nvim-astro6]
-# input_path = '~/.config/noctalia/templates/nvim-base16.lua'
-# output_path = '~/.config/nvim-astro6/lua/plugins/matugen-noctalia-astro6.lua'
-
-# [theme.templates.user.nvim-nvchad]
+# [theme.templates.user.nvim-base46]
 # input_path = '~/.config/noctalia/templates/nvim-base46.lua'
 # output_path = '~/.local/share/nvim-nvchad/lazy/base46/lua/base46/themes/matugen.lua'
 # post_hook = 'pkill -SIGUSR1 nvim'
 
-# [theme.templates.user.nvim-base16]
-# input_path = '~/.config/noctalia/templates/base16.yaml'
-# output_path = '~/.config/nvim-astro6/lua/schemes/matugen.yaml'
+# [theme.templates.user.nvim-colors]
+# input_path = '~/.config/noctalia/templates/nvim-colors.json'
+# output_path = '~/.cache/matugen/nvim-colors.json'
+# post_hook = 'pkill -SIGUSR1 nvim'

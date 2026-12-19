@@ -15,3 +15,13 @@
 -- hl.bind("CTRL + J", hl.dsp.send_shortcut({ mods = "", key = "DOWN" }))
 -- hl.bind("CTRL + K", hl.dsp.send_shortcut({ mods = "", key = "UP" }))
 -- hl.bind("CTRL + L", hl.dsp.send_shortcut({ mods = "", key = "RIGHT" }))
+
+-- "Smart gaps" / "No gaps when only"
+-- hl.workspace_rule({ workspace = "w[tv1]s[false]", gaps_out = 0, gaps_in = 0 })
+-- hl.workspace_rule({ workspace = "f[1]s[false]", gaps_out = 0, gaps_in = 0 })
+-- hl.window_rule({ match = { float = false, workspace = "w[tv1]s[false]" }, border_size = 0 })
+-- hl.window_rule({ match = { float = false, workspace = "w[tv1]s[false]" }, rounding = 0 })
+-- hl.window_rule({ match = { float = false, workspace = "f[1]s[false]" }, border_size = 0 })
+-- hl.window_rule({ match = { float = false, workspace = "f[1]s[false]" }, rounding = 0 })
+
+-- hl.workspace_rule({ workspace = "m[HDMI-A-1]", layout = "monocle" })

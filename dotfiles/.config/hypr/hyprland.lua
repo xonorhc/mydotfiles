@@ -9,11 +9,11 @@
 require("configs.monitors")
 
 ---- MY PROGRAMS ----
-Run         = "uwsm app -- "
-Terminal    = "foot" .. " "
+Run = "uwsm app -- "
+Terminal = "foot" .. " "
 FileManager = "thunar" .. " "
-Browser     = "flatpak run app.zen_browser.zen" .. " "
-ScriptsDir  = os.getenv("HOME") .. "/.config/hypr/scripts/"
+Browser = "flatpak run app.zen_browser.zen" .. " "
+ScriptsDir = os.getenv("HOME") .. "/.config/hypr/scripts/"
 
 ---- AUTOSTART ----
 require("configs.autostart")
@@ -25,7 +25,7 @@ require("configs.environment")
 hl.permission({ binary = "/usr/bin/grim", type = "screencopy", mode = "allow" })
 hl.permission({ binary = "/usr/bin/wf-recorder", type = "screencopy", mode = "allow" })
 hl.permission({ binary = "/usr/(lib|libexec|lib64)/xdg-desktop-portal-hyprland", type = "screencopy", mode = "allow" })
-hl.permission({ binary = "^(io.github.seadve.Kooha)$" , type = "screencopy", mode = "allow" })
+hl.permission({ binary = "^(io.github.seadve.Kooha)$", type = "screencopy", mode = "allow" })
 
 ---- LOOK AND FEEL ----
 require("colors")

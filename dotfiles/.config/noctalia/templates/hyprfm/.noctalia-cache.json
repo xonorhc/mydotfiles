@@ -1,0 +1,12 @@
+{
+  "files": {
+    "README.md": "743beef3371c7441a5665f12d4496007",
+    "apply.sh": "47957eca9c3701335d37c4650bd82ce2",
+    "hyprfm.toml": "34f417e98e15035bb38885819d4761df",
+    "screenshot-dark.png": "e672940d2449eea697a52bb67232c088",
+    "screenshot-light.png": "aa92ba93bfeb67a4875d59c915b5756a",
+    "template.toml": "1bdd6b23070b17d227b8aeb246426145",
+    "undo.sh": "6d780bb86c5d7977042f327ef803adb5"
+  },
+  "version": 1
+}

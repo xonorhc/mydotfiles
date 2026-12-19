@@ -1,0 +1,10 @@
+{
+  "files": {
+    "README.md": "daa77067e3d2e7cf2f8146df7d62f862",
+    "apply.sh": "387534ea8a51f9857e40d623726324fe",
+    "starship.toml": "284b960053dedc741245ef5d04148623",
+    "template.toml": "d4211687f5565b0726d723ee6c716aff",
+    "undo.sh": "619480c8d66c05bf3f3f254f3f6286a7"
+  },
+  "version": 1
+}

@@ -2,7 +2,7 @@
 	"name": "My Dotfiles - Noctalia Shell",
 	"id": "com.xonorhc.dotfiles.noctalia.dev",
 	"description": "Hyprland with Noctalia Shell",
-	"version":"0.1.3",
+	"version":"0.1.4",
 	"author": "Anachronox",
 	"homepage": "https://github.com/xonorhc/mydotfiles",
 	"dependencies": "",

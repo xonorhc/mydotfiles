@@ -1,9 +1,11 @@
 [bar.default]
 capsule = true
+capsule_opacity = 0.9699999783188105
+center = [ "clock", "date", "media" ]
+concave_edge_corners = false
 end = [
-    "mini-docker",
-    "tray",
     "notifications",
+    "clipboard",
     "network",
     "bluetooth",
     "volume",
@@ -12,13 +14,21 @@ end = [
     "control-center",
     "session"
 ]
-font_family = "GeistMono Nerd Font"
-margin_ends = 0
-radius = 0
-start = [ "launcher", "workspaces", "media" ]
+font_family = "GeistMono Nerd Font Mono"
+margin_edge = 3
+start = [ "launcher", "wallpaper", "workspaces", "tray", "mini-docker" ]
 
     [bar.default.monitor.HDMI-A-1]
     enabled = false
+
+[battery]
+warning_threshold = 20
+
+    [battery.device."/org/freedesktop/UPower/devices/keyboard_dev_CF_34_FE_07_19_E3"]
+    warning_threshold = 20
+
+[brightness]
+enable_scheduled_brightness = true
 
 [config]
 
@@ -33,6 +43,12 @@ widget_order = []
     visible = true
 
     [desktop_widgets.widget]
+
+[location]
+auto_locate = true
+
+[lockscreen]
+enabled = false
 
 [lockscreen_widgets]
 enabled = false
@@ -100,81 +116,65 @@ widget_order = [ "lockscreen-login-box@eDP-1", "lockscreen-login-box@HDMI-A-1" ]
         show_unlock_hint = true
         show_weather = true
 
+[nightlight]
+enabled = true
+
 [plugins]
-enabled = [
-    "noctalia/bitwarden",
-    "noctalia/translator",
-    "noctalia/screen_recorder",
-    "noctalia/timer",
-    "yuuto/arch-updater",
-    "damian-ds7/battery-threshold",
-    "oldirtty/color_picker",
-    "8bury/mini-docker",
-    "thepunkoff/pomodoro",
-    "lucasoe/proton-pass",
-    "noctalia/kaomoji"
-]
+enabled = [ "noctalia/screen_recorder", "8bury/mini-docker", "noctalia/kaomoji", "noctalia/translator", "noctalia/timer" ]
 
 [shell]
 font_family = "Adwaita Sans"
-telemetry_enabled = true
+screen_time_enabled = true
 
-[templates]
+    [shell.launcher]
+    categories = false
+    compact = true
+    layout = "simple"
+    show_session_button = false
+    show_settings_button = false
+
+    [shell.panel]
+    clipboard_position = "auto"
+    control_center_placement = "floating"
+    launcher_position = "auto"
+    open_near_click_clipboard = true
+    open_near_click_control_center = true
+    open_near_click_launcher = true
+    open_near_click_session = true
+    open_near_click_wallpaper = true
+    polkit_position = "auto"
+    session_placement = "floating"
+    transparency_mode = "soft"
+    wallpaper_placement = "floating"
 
 [theme]
-builtin = "Dracula"
 community_palette = "SeaBed"
-custom_palette = "Shades-of-Purple"
-mode = "dark"
+custom_palette = "CatppuccinMochaPink"
 source = "builtin"
 wallpaper_scheme = "faithful"
 
     [theme.templates]
-    builtin_ids = [ "btop", "cava", "foot", "gtk3", "gtk4", "hyprland", "kitty", "qt", "starship" ]
-    community_ids = [
-        "zen-browser",
-        "gimp",
-        "libreoffice",
-        "fuzzel",
-        "rofi",
-        "fastfetch",
-        "thunderbird",
-        "zathura",
-        "zellij",
-        "thunar",
-        "fzf",
-        "lazygit",
-        "oh-my-posh",
-        "starship",
-        "yazi"
-    ]
-
-        [theme.templates.user.hyprland]
-        input_path = "~/.config/noctalia/templates/hyprland-colors.lua"
-        output_path = "~/.config/hypr/colors.lua"
-        post_hook = "hyprctl reload"
-
-        [theme.templates.user.terminal-sequences]
-        input_path = "~/.config/noctalia/templates/terminal-sequences"
-        output_path = "~/.cache/terminal-sequences"
-        post_hook = "tee /dev/pts/[0-9]* < ~/.cache/terminal-sequences"
+    builtin_ids = [ "btop", "cava", "foot", "gtk3", "gtk4", "hyprland", "kitty", "qt" ]
+    community_ids = [ "zen-browser", "gimp", "qbittorrent", "zathura", "thunar", "fzf", "lazydocker", "lazygit", "yazi" ]
 
 [wallpaper]
-directory = "~/Dropbox/wallpaper"
+directory = "/home/chronox/Dropbox/wallpaper"
 enabled = true
-transition_duration = 100
 
     [wallpaper.default]
-    path = "~/Dropbox/wallpaper/Dracula/jack_wang_morgana.jpg"
+    path = "/home/chronox/Dropbox/wallpaper/CatppuccinMocha/jordan_outlaw_claymore_clare.jpg"
 
     [wallpaper.last]
-    path = "~/Dropbox/wallpaper/Dracula/jack_wang_morgana.jpg"
+    path = "/home/chronox/Dropbox/wallpaper/CatppuccinMocha/jordan_outlaw_claymore_clare.jpg"
 
     [wallpaper.monitors.HDMI-A-1]
-    path = "~/Dropbox/wallpaper/Dracula/jack_wang_morgana.jpg"
+    path = "/home/chronox/Dropbox/wallpaper/CatppuccinMocha/jordan_outlaw_claymore_clare.jpg"
 
     [wallpaper.monitors.eDP-1]
-    path = "~/Dropbox/wallpaper/Dracula/jack_wang_morgana.jpg"
+    path = "/home/chronox/Dropbox/wallpaper/CatppuccinMocha/jordan_outlaw_claymore_clare.jpg"
+
+[widget.media]
+enabled = false
 
 [widget.mini-docker]
 type = "8bury/mini-docker:mini-docker"

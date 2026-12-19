@@ -1,0 +1,10 @@
+{
+  "files": {
+    "README.md": "96440126027b1a16097aea25c3b6dfa9",
+    "apply.sh": "e113b9dbc9bc727864d8605461c181df",
+    "lazydocker.yml": "736a137cbd0c76a5d3c7ded36c5abe01",
+    "template.toml": "d456dcb4f28b1d9cf979527d491ffbf0",
+    "undo.sh": "09e736c8ac102f99e693dbeef48d0e44"
+  },
+  "version": 1
+}
