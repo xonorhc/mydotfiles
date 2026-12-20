@@ -36,6 +36,17 @@ block_postfix = "*>"
 # Relative paths will be resolved from the path `config.toml` is in.
 import_json_files = ["./custom3.json"]
 
+# Defaults to the contrast from CLI if unspecified.
+# Value from -1 to 1.
+# -1 represents minimum contrast, 0 represents standard (i.e. the design as spec'd),
+# and 1 represents maximum contrast.
+contrast = 1.0
+
+# Will set the source color index just like the `--source-color-index` CLI flag (0 - 4).
+# 0 = most dominant, 1 = 2nd most dominant, etc.
+# IF the CLI flag is specified, it will override this value.
+source_color_index = 1
+
 [config.wallpaper]
 # Whether to set the wallpaper or not
 set = true
@@ -43,7 +54,7 @@ set = true
 # The base command to run for applying the wallpaper.
 # Keywords like {{ image }} or anything that works inside of hooks works here.
 # You could also set a static color if you use the color keywords and the wallpaper setter supports it.
-command = "swww img --transition-type center {{ image }}"
+command = "awww img --transition-type center {{ image }}"
 
 # For example, killing the wallpaper daemon. Usage is like a normal hook.
 # pre_hook = ""
@@ -63,7 +74,8 @@ output_path = "./a/colors-generated.whatever-extension"
 index = 1
 
 # Defaults to the type from CLI if unspecified.
-# One of `SchemeContent`, `SchemeExpressive`, `SchemeFidelity`, `SchemeFruitSalad`, `SchemeMonochrome`, `SchemeNeutral`, `SchemeRainbow`, `SchemeTonalSpot`, `SchemeVibrant`
+# One of `SchemeContent`, `SchemeExpressive`, `SchemeFidelity`, `SchemeFruitSalad`, `SchemeMonochrome`,
+# `SchemeNeutral`, `SchemeRainbow`, `SchemeTonalSpot`, `SchemeVibrant`, `SchemeSmart`
 type = "SchemeExpressive"
 
 # For testing of the `--continue-on-error` flag
@@ -111,7 +123,7 @@ expr_postfix = "}}"
 # Example: To use the original red color you would use `{{ red_source }}` instead of `{{ red }}`
 
 # If you don't want to use the other colors that are automatically generated (on_color, on_color_container) you can just import a custom json with the colors instead.
-# For an example of importing json see: https://iniox.github.io/#matugen/usage/importing-json
+# For an example of importing json see: https://iniox.github.io/docs/matugen/usage/#importing-json
 [config.custom_colors]
 red = "#ff0000"
 blue = "#0000ff"

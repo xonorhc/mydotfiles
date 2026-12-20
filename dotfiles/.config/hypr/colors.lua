@@ -1,4 +1,3 @@
-image = "Null"
 
 baby_pink = "#ff79c6"
 

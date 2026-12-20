@@ -19,15 +19,6 @@ caching = false
   orange = "#ffa332"
   cyan = "#3DDBD9"
 
-[templates.kitty]
-input_path = './templates/kitty-colors.conf'
-output_path = '~/.config/kitty/themes/Matugen.conf'
-post_hook = "kitty +kitten themes --reload-in=all Matugen"
-
-[templates.foot]
-input_path = './templates/foot.ini'
-output_path = '~/.config/foot/colors.ini'
-
 [templates.hyprland]
 input_path = './templates/hyprland-colors.lua'
 output_path = '~/.config/hypr/colors.lua'
@@ -38,19 +29,14 @@ input_path = './templates/colors.css'
 output_path = '~/.config/waybar/colors.css'
 post_hook = 'pkill -SIGUSR2 waybar'
 
+[templates.swaync]
+input_path = "./templates/colors.css"
+output_path = "~/.config/swaync/colors.css"
+post_hook = "swaync-client -rs"
+
 [templates.fuzzel]
 input_path = './templates/fuzzel.ini'
 output_path = '~/.config/fuzzel/colors.ini'
-
-[templates.btop]
-input_path = './templates/btop.theme'
-output_path = '~/.config/btop/themes/colors.theme'
-post_hook = 'pkill -USR2 btop || true'
-
-[templates.cava]
-input_path = '~/.config/matugen/templates/cava-colors.ini'
-output_path = '~/.config/cava/themes/colors.cava'
-post_hook = 'pkill -USR1 cava || true'
 
 [templates.gtk3]
 input_path = './templates/gtk-colors.css'
@@ -69,34 +55,49 @@ output_path = '~/.config/qt5ct/colors/matugen.conf'
 input_path = './templates/qtct-colors.conf'
 output_path = '~/.config/qt6ct/colors/matugen.conf'
 
-[templates.yazi]
-input_path = './templates/yazi-theme.toml'
-output_path = '~/.config/yazi/theme.toml'
-
 [templates.zathura]
 input_path = './templates/zathura-colors'
 output_path = '~/.config/zathura/zathurarc'
 
-[templates.swaync]
-input_path = "./templates/colors.css"
-output_path = "~/.config/swaync/colors.css"
-post_hook = "swaync-client -rs"
+[templates.yazi]
+input_path = './templates/yazi-theme.toml'
+output_path = '~/.config/yazi/theme.toml'
+
+[templates.foot]
+input_path = './templates/foot.ini'
+output_path = '~/.config/foot/colors.ini'
+
+[templates.terminal-sequences]
+input_path = '~/.config/matugen/templates/terminal-sequences'
+output_path = '~/.cache/terminal-sequences'
+post_hook = 'tee /dev/pts/[0-9]* < ~/.cache/terminal-sequences'
+
+[templates.kitty]
+input_path = './templates/kitty-colors.conf'
+output_path = '~/.config/kitty/themes/Matugen.conf'
+post_hook = "kitty +kitten themes --reload-in=all Matugen"
+
+[templates.btop]
+input_path = './templates/btop.theme'
+output_path = '~/.config/btop/themes/colors.theme'
+post_hook = 'pkill -USR2 btop || true'
+
+[templates.cava]
+input_path = '~/.config/matugen/templates/cava-colors.ini'
+output_path = '~/.config/cava/themes/colors.cava'
+post_hook = 'pkill -USR1 cava || true'
 
 [templates.nvim]
 input_path = './templates/nvim-colors.vim'
 output_path = '~/.config/nvim/colors/matugen.vim'
 post_hook = 'pkill -SIGUSR1 nvim'
 
-# [templates.nvim-astro6]
-# input_path = '~/.config/matugen/templates/nvim-base16.lua'
-# output_path = '~/.config/nvim-astro6/lua/plugins/matugen-fuzzel-astro6.lua'
+[templates.nvim-matugen]
+input_path = "~/.config/matugen/templates/nvim-colors.json"
+output_path = "~/.cache/matugen/nvim-colors.json"
+post_hook = "pkill -SIGUSR1 nvim"
 
-# [templates.nvim-nvchad]
-# input_path = '~/.config/matugen/templates/nvim-base46.lua'
-# output_path = '~/.local/share/nvim-nvchad/lazy/base46/lua/base46/themes/matugen.lua'
-# post_hook = 'pkill -SIGUSR1 nvim'
-
-[templates.terminal-sequences]
-input_path = '~/.config/matugen/templates/terminal-sequences'
-output_path = '~/.cache/terminal-sequences'
-post_hook = 'tee /dev/pts/[0-9]* < ~/.cache/terminal-sequences'
+[templates.nvim-nvchad]
+input_path = '~/.config/matugen/templates/nvim-base46.lua'
+output_path = '~/.local/share/nvim-nvchad/lazy/base46/lua/base46/themes/matugen.lua'
+post_hook = 'pkill -SIGUSR1 nvim'
