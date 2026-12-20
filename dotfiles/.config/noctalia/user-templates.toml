@@ -8,22 +8,22 @@
 # output_path = "~/.config/myapp/theme.css"
 # post_hook = "myapp --reload-theme"
 
-# [theme.templates.user.hyprland]
-# input_path = '~/.config/noctalia/templates/hyprland-colors.lua'
-# output_path = '~/.config/hypr/colors.lua'
-# post_hook = 'hyprctl reload'
+[theme.templates.user.hyprland]
+input_path = '~/.config/noctalia/templates/hyprland-colors.lua'
+output_path = '~/.config/hypr/colors.lua'
+post_hook = 'hyprctl reload'
 
-# [theme.templates.user.terminal-sequences]
-# input_path = '~/.config/noctalia/templates/terminal-sequences'
-# output_path = '~/.cache/terminal-sequences'
-# post_hook = 'tee /dev/pts/[0-9]* < ~/.cache/terminal-sequences'
+[theme.templates.user.terminal-sequences]
+input_path = '~/.config/noctalia/templates/terminal-sequences'
+output_path = '~/.cache/terminal-sequences'
+post_hook = 'tee /dev/pts/[0-9]* < ~/.cache/terminal-sequences'
 
-# [theme.templates.user.nvim-base46]
-# input_path = '~/.config/noctalia/templates/nvim-base46.lua'
-# output_path = '~/.local/share/nvim-nvchad/lazy/base46/lua/base46/themes/matugen.lua'
-# post_hook = 'pkill -SIGUSR1 nvim'
+[theme.templates.user.nvim-colors]
+input_path = '~/.config/noctalia/templates/nvim-colors.json'
+output_path = '~/.cache/matugen/nvim-colors.json'
+post_hook = 'pkill -SIGUSR1 nvim'
 
-# [theme.templates.user.nvim-colors]
-# input_path = '~/.config/noctalia/templates/nvim-colors.json'
-# output_path = '~/.cache/matugen/nvim-colors.json'
-# post_hook = 'pkill -SIGUSR1 nvim'
+[theme.templates.user.nvim-base46]
+input_path = '~/.config/noctalia/templates/nvim-base46.lua'
+output_path = '~/.local/share/nvim-nvchad/lazy/base46/lua/base46/themes/matugen.lua'
+post_hook = 'pkill -SIGUSR1 nvim'

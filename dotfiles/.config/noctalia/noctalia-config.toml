@@ -158,20 +158,7 @@ wallpaper_scheme = "faithful"
     community_ids = [ "zen-browser", "gimp", "qbittorrent", "zathura", "thunar", "fzf", "lazydocker", "lazygit", "yazi" ]
 
 [wallpaper]
-directory = "/home/chronox/Dropbox/wallpaper"
-enabled = true
-
-    [wallpaper.default]
-    path = "/home/chronox/Dropbox/wallpaper/CatppuccinMocha/jordan_outlaw_claymore_clare.jpg"
-
-    [wallpaper.last]
-    path = "/home/chronox/Dropbox/wallpaper/CatppuccinMocha/jordan_outlaw_claymore_clare.jpg"
-
-    [wallpaper.monitors.HDMI-A-1]
-    path = "/home/chronox/Dropbox/wallpaper/CatppuccinMocha/jordan_outlaw_claymore_clare.jpg"
-
-    [wallpaper.monitors.eDP-1]
-    path = "/home/chronox/Dropbox/wallpaper/CatppuccinMocha/jordan_outlaw_claymore_clare.jpg"
+enabled = false
 
 [widget.media]
 enabled = false
