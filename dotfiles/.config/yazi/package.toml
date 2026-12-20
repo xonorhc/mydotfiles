@@ -1,7 +1,7 @@
 [[plugin.deps]]
 use = "pirafrank/what-size"
-rev = "1cb456f"
-hash = "7699acf73a1079f8a4afef5cec84ce73"
+rev = "777460d"
+hash = "48de5f39b15bbb58d0fd921aad7218b7"
 
 [[plugin.deps]]
 use = "Lil-Dank/lazygit"
@@ -10,12 +10,12 @@ hash = "6ea5f37c7f219671ec504cb8311f889d"
 
 [[plugin.deps]]
 use = "yazi-rs/plugins:git"
-rev = "97fc4fe"
+rev = "67cefda"
 hash = "347cc6b190eb0c2fd60513cc7ae37412"
 
 [[plugin.deps]]
 use = "yazi-rs/plugins:mount"
-rev = "97fc4fe"
+rev = "67cefda"
 hash = "87c6735e90fec4b6d8aca02451dde8a6"
 
 [[plugin.deps]]
@@ -40,7 +40,7 @@ hash = "68603fdd1dcaf415227e2c77a9317947"
 
 [[plugin.deps]]
 use = "yazi-rs/plugins:no-status"
-rev = "97fc4fe"
+rev = "67cefda"
 hash = "3e023d31f29201efdac2a6ae35fedb78"
 
 [flavor]

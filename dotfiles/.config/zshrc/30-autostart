@@ -2,7 +2,9 @@
 # AUTOSTART
 # -----------------------------------------------------
 
-# The Fuzzy Finder command
+# -----------------------------------------------------
+# Fuzzy Finder
+# -----------------------------------------------------
 finder() {
     # Run the script and capture the result
     local result=$($HOME/.config/hypr/scripts/finder)
@@ -21,7 +23,6 @@ finder() {
     fi
 }
 
-# Content file search
 fif() {
   local file
   local line
@@ -35,14 +36,29 @@ fif() {
   fi
 }
 
-# Yazi integration
+# -----------------------------------------------------
+# Yazi Integration
+# -----------------------------------------------------
 function y() {
-	local tmp="$(mktemp -t "yazi-cwd.XXXXXX")" cwd
+	local tmp cwd; tmp="$(mktemp -t "yazi-cwd.XXXXXX")"
 	command yazi "$@" --cwd-file="$tmp"
 	IFS= read -r -d '' cwd < "$tmp"
-	[ "$cwd" != "$PWD" ] && [ -d "$cwd" ] && builtin cd -- "$cwd"
+	[ "$cwd" != "$PWD" ] && [ -d "$cwd" ] && builtin cd -- "$cwd" || builtin true
 	command rm -f -- "$tmp"
 }
+
+if [[ -n "$YAZI_ID" ]]; then
+	function _yazi_cd() {
+		ya emit cd "$PWD"
+	}
+	add-zsh-hook zshexit _yazi_cd
+fi
+
+YAZI_TERM=""
+if [ -n "$YAZI_LEVEL" ]; then
+	YAZI_TERM="|  Yazi terminal: "
+fi
+PS1="$PS1$YAZI_TERM"
 
 # -----------------------------------------------------
 # Zellij autostart

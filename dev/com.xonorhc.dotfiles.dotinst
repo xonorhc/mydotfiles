@@ -1,8 +1,8 @@
 {
-	"name": "My Dotfiles DEV - Rofi",
+	"name": "My Dotfiles DEV - HyprRofi",
 	"id": "com.xonorhc.dotfiles.rofi.dev",
-	"description": "Arch/Hyprland with Rofi",
-	"version":"1.0.3",
+	"description": "Arch + Hyprland + Matugen + Rofi",
+	"version":"1.0.4",
 	"author": "Anachronox",
 	"homepage": "https://github.com/xonorhc/mydotfiles",
 	"dependencies": "",

@@ -10,6 +10,12 @@
 -- GENERAL / GLOBAL SETTINGS
 -----------------------------------------------------------------------------
 
+hl.window_rule({
+	match = { float = true },
+	size = "800 600",
+	center = true,
+})
+
 local suppressMaximizeRule = hl.window_rule({
 	-- Ignore maximize requests from all apps. You'll probably like this.
 	name = "suppress-maximize-events",

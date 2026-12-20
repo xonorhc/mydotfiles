@@ -1,4 +1,3 @@
-image = "Null"
 
 background = "#282a36"
 
