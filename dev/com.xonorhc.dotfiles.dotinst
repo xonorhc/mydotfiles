@@ -2,7 +2,7 @@
 	"name": "My Dotfiles - HyprFuzzel",
 	"id": "com.xonorhc.dotfiles.fuzzel.dev",
 	"description": "Hyprland + Matugen + Waybar + Fuzzel + SwayNC",
-	"version":"1.0.5",
+	"version":"1.0.6",
 	"author": "Anachronox",
 	"homepage": "https://github.com/xonorhc/mydotfiles",
 	"dependencies": "",

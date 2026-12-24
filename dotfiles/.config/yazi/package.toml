@@ -45,8 +45,8 @@ hash = "14558d2829c0aa05e99c57de8f74d199"
 
 [[plugin.deps]]
 use = "AnirudhG07/archivemount"
-rev = "f5c5c5c"
-hash = "89487f3b53bdf605e990a9575ec244d5"
+rev = "a3d3a65"
+hash = "305991b6cc856e5f7c80e61be9e8a6bc"
 
 [[plugin.deps]]
 use = "yazi-rs/plugins:vcs-files"

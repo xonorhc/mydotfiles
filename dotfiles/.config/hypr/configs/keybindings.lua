@@ -68,7 +68,7 @@ hl.bind(mainMod .. " + K", hl.dsp.focus({ direction = "up" }))
 hl.bind(mainMod .. " + J", hl.dsp.focus({ direction = "down" }))
 
 -- To switch between windows in a floating workspace:
-hl.bind("ALT + TAB", function()
+hl.bind(mainMod .. " + TAB", function()
     local window = hl.get_active_window()
     if not window then return end
     hl.dispatch(hl.dsp.window.cycle_next({

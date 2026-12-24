@@ -63,6 +63,14 @@ output_path = '~/.config/zathura/zathurarc'
 input_path = './templates/yazi-theme.toml'
 output_path = '~/.config/yazi/theme.toml'
 
+[templates.lazygit]
+input_path = '~/.config/matugen/templates/lazygit.yml'
+output_path = '~/.config/lazygit/config.yml'
+
+[templates.lazydocker]
+input_path = '~/.config/matugen/templates/lazydocker.yml'
+output_path = '~/.config/lazydocker/config.yml'
+
 [templates.foot]
 input_path = './templates/foot.ini'
 output_path = '~/.config/foot/colors.ini'
@@ -84,7 +92,7 @@ post_hook = 'pkill -USR2 btop || true'
 
 [templates.cava]
 input_path = '~/.config/matugen/templates/cava-colors.ini'
-output_path = '~/.config/cava/themes/colors.cava'
+output_path = '~/.config/cava/config'
 post_hook = 'pkill -USR1 cava || true'
 
 [templates.nvim]
