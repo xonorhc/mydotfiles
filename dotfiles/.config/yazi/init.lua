@@ -1,15 +1,13 @@
-require("git"):setup {
-	order = 1500,
-}
+require("no-status"):setup()
+
+require("zoxide"):setup({
+	update_db = true,
+})
 
 require("session"):setup({
 	sync_yanked = true,
 })
 
-require("what-size"):setup({
-	priority = 400,
-	LEFT = "",
-	RIGHT = " ",
+require("git"):setup({
+	order = 1500,
 })
-
-require("no-status"):setup()

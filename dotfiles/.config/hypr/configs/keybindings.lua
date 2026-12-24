@@ -14,36 +14,36 @@ hl.bind(mainMod .. " + E",         hl.dsp.exec_cmd(Run .. Terminal .. "-e yazi")
 hl.bind(mainMod .. " + N",         hl.dsp.exec_cmd(Run .. Terminal .. "-e nvim"))
 hl.bind(mainMod .. " + SHIFT + N", hl.dsp.exec_cmd(Run .. Terminal .. "-e jrnl study"))
 hl.bind(mainMod .. " + SHIFT + D", hl.dsp.exec_cmd(Run .. Terminal .. "-e nb shell"))
-hl.bind(mainMod .. " + B", hl.dsp.exec_cmd(Run .. Browser))
+hl.bind(mainMod .. " + B",         hl.dsp.exec_cmd(Run .. Browser))
 hl.bind(mainMod .. " + SHIFT + B", hl.dsp.exec_cmd(Run .. Browser .. "--private-window"))
 hl.bind(mainMod .. " + SHIFT + I", hl.dsp.exec_cmd(Run .. "flatpak run com.jeffser.Alpaca"))
 hl.bind(mainMod .. " + SHIFT + E", hl.dsp.exec_cmd(Run .. FileManager))
 
 -- Float apps
 hl.bind( mainMod .. " + SHIFT + RETURN", hl.dsp.exec_cmd(Run .. Terminal, { tag = "+float_term" }))
-hl.bind( mainMod .. " + ALT + D", hl.dsp.exec_cmd(Run .. Terminal .. "-e " .. ScriptsDir .. "nb_daily", { tag = "+float_term" }))
-hl.bind( mainMod .. " + ALT + N", hl.dsp.exec_cmd( Run .. Terminal .. "-e jrnl --config-override editor 'nvim -c \"startinsert\"'", { tag = "+float_term" }))
-hl.bind(mainMod .. " + D", hl.dsp.exec_cmd(Run .. Terminal .. "-e lazydocker", { tag = "+float_term" }))
-hl.bind(mainMod .. " + SHIFT + P", hl.dsp.exec_cmd(Run .. Terminal .. "-e lazysql", { tag = "+float_term" }))
+hl.bind( mainMod .. " + ALT + D",        hl.dsp.exec_cmd(Run .. Terminal .. "-e " .. ScriptsDir .. "nb_daily", { tag = "+float_term" }))
+hl.bind( mainMod .. " + ALT + N",        hl.dsp.exec_cmd( Run .. Terminal .. "-e jrnl --config-override editor 'nvim -c \"startinsert\"'", { tag = "+float_term" }))
+hl.bind(mainMod .. " + D",               hl.dsp.exec_cmd(Run .. Terminal .. "-e lazydocker", { tag = "+float_term" }))
+hl.bind(mainMod .. " + SHIFT + P",       hl.dsp.exec_cmd(Run .. Terminal .. "-e sabiql", { tag = "+float_term" }))
 
 -- Menus & Tools
 local menuConfig = os.getenv("HOME") .. "/.config/rofi/"
-hl.bind(mainMod .. " + A",         hl.dsp.exec_cmd("pkill " .. Menu .. " || " .. Run .. Menu .. "-show drun -modi drun,filebrowser,run,window"))
-hl.bind("SHIFT + Tab",             hl.dsp.exec_cmd(Run .. Menu .. "-show window -replace -config " .. menuConfig .. "config-compact.rasi"))
-hl.bind(mainMod .. " + V",         hl.dsp.exec_cmd("cliphist list | " .. Run .. Menu .. "-dmenu -display-columns 2 -replace -config " .. menuConfig .. "config-cliphist.rasi | cliphist decode | wl-copy"))
-hl.bind(mainMod .. " + SHIFT + W",   hl.dsp.exec_cmd(ScriptsDir .. "rofi-websearch"))
-hl.bind(mainMod .. " + SHIFT + T",   hl.dsp.exec_cmd(ScriptsDir .. "rofi-translator"))
-hl.bind(mainMod .. " + SLASH",  hl.dsp.exec_cmd(ScriptsDir .. "rofi-themeselector"))
+hl.bind(mainMod .. " + A",             hl.dsp.exec_cmd("pkill " .. Menu .. " || " .. Run .. Menu .. "-show drun -modi drun,filebrowser,run,window"))
+hl.bind("ALT + Tab",                   hl.dsp.exec_cmd(Run .. Menu .. "-show window -replace -config " .. menuConfig .. "config-compact.rasi"))
+hl.bind(mainMod .. " + V",             hl.dsp.exec_cmd("cliphist list | " .. Run .. Menu .. "-dmenu -display-columns 2 -replace -config " .. menuConfig .. "config-cliphist.rasi | cliphist decode | wl-copy"))
+hl.bind(mainMod .. " + SHIFT + W",     hl.dsp.exec_cmd(ScriptsDir .. "rofi-websearch"))
+hl.bind(mainMod .. " + SHIFT + T",     hl.dsp.exec_cmd(ScriptsDir .. "rofi-translator"))
+hl.bind(mainMod .. " + SLASH",         hl.dsp.exec_cmd(ScriptsDir .. "rofi-themeselector"))
 hl.bind(mainMod .. " + SHIFT + SLASH", hl.dsp.exec_cmd(ScriptsDir .. "rofi-colorselector"))
-hl.bind(mainMod .. " + CTRL + Q",  hl.dsp.exec_cmd(ScriptsDir .. "rofi-powermenu"))
-hl.bind("CTRL + ALT + P",          hl.dsp.exec_cmd(Run .. "hyprpicker -a"))
+hl.bind(mainMod .. " + CTRL + Q",      hl.dsp.exec_cmd(ScriptsDir .. "rofi-powermenu"))
+hl.bind("CTRL + ALT + P",              hl.dsp.exec_cmd(Run .. "hyprpicker -a"))
 
 -- System & Power
 hl.bind(mainMod .. " + SHIFT + ESCAPE", hl.dsp.exec_cmd("uwsm stop"))
 hl.bind("CTRL + ALT + ESCAPE",          hl.dsp.exec_cmd("command -v hyprshutdown >/dev/null 2>&1 && hyprshutdown || hyprctl dispatch 'hl.dsp.exit()'"))
 hl.bind(mainMod .. " + SHIFT + R",      hl.dsp.exec_cmd("systemctl --user restart 'app-*.service' && hyprctl reload"))
 hl.bind(mainMod .. " + CTRL + L",       hl.dsp.exec_cmd("hyprlock"))
-hl.bind(mainMod .. " + ALT  + W",      hl.dsp.exec_cmd(Run .. "~/.config/waybar/launch"))
+hl.bind(mainMod .. " + ALT  + W",       hl.dsp.exec_cmd(Run .. "~/.config/waybar/launch"))
 hl.bind("CTRL + ALT_R",                 hl.dsp.exec_cmd("killall -SIGUSR1 waybar"))
 
 -- Screenshots
@@ -80,15 +80,7 @@ hl.bind(mainMod .. " + K", hl.dsp.focus({ direction = "up" }))
 hl.bind(mainMod .. " + J", hl.dsp.focus({ direction = "down" }))
 
 -- To switch between windows in a floating workspace:
-hl.bind("SUPER + Tab", function()
-    -- Change focus to another window
-    hl.dispatch(hl.dsp.window.cycle_next())
-    -- Bring it to the top
-    hl.dispatch(hl.dsp.window.alter_zorder({ mode = "top" }))
-end)
-
--- To switch between windows in a floating workspace:
-hl.bind("ALT + TAB", function()
+hl.bind(mainMod .. " + TAB", function()
     local window = hl.get_active_window()
     if not window then return end
     hl.dispatch(hl.dsp.window.cycle_next({

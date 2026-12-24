@@ -9,7 +9,7 @@ open = [
 	{ run = "xdg-open %s1", desc = "Open" },
 ]
 extract = [
-	{ run = 'ya pub extract --list "$@"', desc = "Extract here", for = "unix" },
+	{ run = "ya pub extract --list %s", desc = "Extract here" },
 ]
 
 [[plugin.prepend_fetchers]]

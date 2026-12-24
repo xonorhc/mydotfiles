@@ -1,6 +1,12 @@
-format = '''
-$directory$git_branch$rust$python
-$character'''
+add_newline = false
+
+format = """
+$directory\
+$git_branch\
+$git_status\
+$cmd_duration\
+$line_break\
+$character"""
 
 palette = 'colors'
 
@@ -16,31 +22,75 @@ color7 = '{{colors.surface.default.hex}}'
 color8 = '{{colors.primary.default.hex}}'
 color9 = '{{colors.tertiary.default.hex}}'
 
-# Prompt symbols 
 [character]
-success_symbol = "[🞈](color9 bold)"
-error_symbol = "[🞈](@{error})"
-vicmd_symbol = "[🞈](#f9e2af)"
+success_symbol = "[>](bold green)"
+error_symbol = "[>](bold red)"
+vimcmd_symbol = "[<](bold cyan)"
+format = "$symbol "
 
 [directory]
-format = "[](fg:color1 bg:color4)[󰉋](bg:color1 fg:color2)[ ](fg:color1 bg:color4)[$path ](fg:color3 bg:color4)[ ](fg:color4)"
-
-[directory.substitutions]
-"Documents" = "󰈙 "
-"Downloads" = " "
-"Music" = " "
-"Pictures" = " "
+style = "bold blue"
+format = "[$path]($style)"
+truncation_length = 3
+truncation_symbol = "../"
+home_symbol = "~"
 
 [git_branch]
-format = "[](fg:color8 bg:color4)[ ](bg:color8 fg:color5)[](fg:color8 bg:color4)[(bg:color8 fg:color5) $branch](fg:color3 bg:color4)[](fg:color4) "
+symbol = "git:"
+style = "bold purple"
+format = " [$symbol$branch]($style)"
+
+[git_status]
+style = "bold red"
+format = " [$all_status$ahead_behind]($style)"
+
+conflicted = "!"
+ahead = "+"
+behind = "-"
+diverged = "<>"
+untracked = "?"
+modified = "*"
+staged = "+"
+renamed = "r"
+deleted = "x"
+
+[cmd_duration]
+min_time = 2000
+show_milliseconds = false
+format = " [$duration](bold yellow)"
+
+[package]
+disabled = true
 
 [time]
-format = "[](fg:color8 bg:color4)[ ](bg:color8 fg:color5)[](fg:color8 bg:color4)[(bg:color8 fg:color5) $time](fg:color3 bg:color4)[](fg:color4) "
-disabled = false
-time_format = "%R" # Hour:Minute Format
+disabled = true
+
+[battery]
+disabled = true
+
+[jobs]
+disabled = true
+
+[memory_usage]
+disabled = true
 
 [python]
-format = "[](fg:color8 bg:color4)[${symbol}${version}](bg:color8 fg:color5)[](fg:color8 bg:color4)[(bg:color8 fg:color5)( ${virtualenv})](fg:color3 bg:color4)[](fg:color4) "
-symbol = ' '
-# pyenv_version_name = true
+symbol = "py:"
+style = "bold yellow"
+format = " [$symbol$virtualenv]($style)"
+pyenv_version_name = true
 pyenv_prefix = 'venv'
+
+detect_extensions = ["py"]
+detect_files = [
+    "pyproject.toml",
+    "requirements.txt",
+    "Pipfile",
+    "setup.py",
+    "tox.ini"
+]
+
+[env_var.VIRTUAL_ENV]
+symbol = "venv:"
+style = "bold yellow"
+format = " [$symbol${env_var}]($style)"

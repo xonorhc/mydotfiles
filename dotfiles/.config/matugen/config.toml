@@ -29,32 +29,44 @@ post_hook = 'gsettings set org.gnome.desktop.interface gtk-theme "adw-gtk3-dark"
 input_path = '~/.config/matugen/templates/gtk-colors.css'
 output_path = '~/.config/gtk-4.0/colors.css'
 
-[templates.kitty]
-input_path = '~/.config/matugen/templates/kitty-colors.conf'
-output_path = '~/.config/kitty/colors.conf'
-post_hook = 'pkill -SIGUSR1 kitty'
+[templates.zathura]
+input_path = '~/.config/matugen/templates/zathura-colors'
+output_path = '~/.config/zathura/zathurarc'
 
-# [templates.foot]
-# input_path = './templates/foot.ini'
-# output_path = '~/.config/foot/colors.ini'
+[templates.yazi]
+input_path = '~/.config/matugen/templates/yazi-theme.toml'
+output_path = '~/.config/yazi/theme.toml'
 
-# [templates.terminal-sequences]
-# input_path = '~/.config/matugen/templates/terminal-sequences'
-# output_path = '~/.cache/terminal-sequences'
-# post_hook = 'tee /dev/pts/[0-9]* < ~/.cache/terminal-sequences'
+[templates.lazygit]
+input_path = '~/.config/matugen/templates/lazygit.yml'
+output_path = '~/.config/lazygit/config.yml'
 
-[templates.zellij]
-input_path = './templates/zellij-theme.kdl'
-output_path = '~/.config/zellij/themes/matugen.kdl'
-post_hook = 'touch ~/.config/zellij/config.kdl'
+[templates.lazydocker]
+input_path = '~/.config/matugen/templates/lazydocker.yml'
+output_path = '~/.config/lazydocker/config.yml'
 
 [templates.starship]
 input_path = './templates/starship-colors.toml'
 output_path = '~/.config/starship.toml'
 
-[templates.yazi]
-input_path = '~/.config/matugen/templates/yazi-theme.toml'
-output_path = '~/.config/yazi/theme.toml'
+[templates.foot]
+input_path = './templates/foot.ini'
+output_path = '~/.config/foot/colors.ini'
+
+[templates.terminal-sequences]
+input_path = '~/.config/matugen/templates/terminal-sequences'
+output_path = '~/.cache/terminal-sequences'
+post_hook = 'tee /dev/pts/[0-9]* < ~/.cache/terminal-sequences'
+
+[templates.kitty]
+input_path = '~/.config/matugen/templates/kitty-colors.conf'
+output_path = '~/.config/kitty/colors.conf'
+post_hook = 'pkill -SIGUSR1 kitty'
+
+[templates.zellij]
+input_path = './templates/zellij-theme.kdl'
+output_path = '~/.config/zellij/themes/matugen.kdl'
+post_hook = 'touch ~/.config/zellij/config.kdl'
 
 [templates.btop]
 input_path = '~/.config/matugen/templates/btop.theme'
@@ -66,10 +78,6 @@ input_path = '~/.config/matugen/templates/cava-colors.ini'
 output_path = '~/.config/cava/config'
 post_hook = 'pkill -USR1 cava || true'
 
-[templates.zathura]
-input_path = '~/.config/matugen/templates/zathura-colors'
-output_path = '~/.config/zathura/zathurarc'
-
 [templates.nvim]
 input_path = './templates/nvim-colors.vim'
 output_path = '~/.config/nvim/colors/matugen.vim'
@@ -80,7 +88,7 @@ input_path = "~/.config/matugen/templates/nvim-colors.json"
 output_path = "~/.cache/matugen/nvim-colors.json"
 post_hook = "pkill -SIGUSR1 nvim"
 
-# [templates.nvim-nvchad]
-# input_path = './templates/nvim-base46.lua'
-# output_path = '~/.local/share/nvim-nvchad/lazy/base46/lua/base46/themes/matugen.lua'
-# post_hook = 'pkill -SIGUSR1 nvim'
+[templates.nvim-nvchad]
+input_path = './templates/nvim-base46.lua'
+output_path = '~/.local/share/nvim-nvchad/lazy/base46/lua/base46/themes/matugen.lua'
+post_hook = 'pkill -SIGUSR1 nvim'
